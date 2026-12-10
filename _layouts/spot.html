@@ -174,6 +174,8 @@ layout: default
     <a href="https://map.kakao.com/link/map/{{ page.spotName | url_encode }},{{ page.lat }},{{ page.lot }}" class="map-link-btn">🗺️ 카카오맵으로 위치 보기</a>
   </div>
 
+  {% include area_links.html title="지역·활동별 물때" %}
+
   <!-- 우아낚시 교차링크 -->
   <div class="crosslink-banner">
     <span>🎣 {{ page.region }} 인근 낚시터·항구 정보가 궁금하다면?</span>

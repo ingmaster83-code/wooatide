@@ -1,0 +1,8 @@
+{% if page.areaLinks and page.areaLinks.size > 0 %}
+<div class="card">
+  <h2>🗺️ {{ include.title }}</h2>
+  <div class="related-grid">
+    {% for l in page.areaLinks %}<a href="{{ l[0] }}" class="related-card"><span class="related-icon">🌊</span><span class="related-name">{{ l[1] }}</span></a>{% endfor %}
+  </div>
+</div>
+{% endif %}

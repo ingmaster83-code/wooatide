@@ -1,0 +1,23 @@
+---
+layout: default
+---
+
+<nav class="breadcrumb">
+  <a href="/">홈</a>
+  {% for c in page.crumbs %}<span>›</span>{% if c[0] %}<a href="{{ c[0] }}">{{ c[1] }}</a>{% else %}<span>{{ c[1] }}</span>{% endif %}{% endfor %}
+</nav>
+
+<div class="tide-layout">
+<div class="tide-page">
+{{ content }}
+</div>
+<aside class="tide-sidebar">
+  <div class="ad-card">{% include ad.html slot="6255378195" label="사이드바" %}</div>
+  {% if page.side and page.side.size > 0 %}
+  <div class="sidebar-nav-card">
+    <h3>🌊 지점별 물때표</h3>
+    {% for s in page.side %}<a href="{{ s[0] }}">{{ s[1] }}</a>{% endfor %}
+  </div>
+  {% endif %}
+</aside>
+</div>
