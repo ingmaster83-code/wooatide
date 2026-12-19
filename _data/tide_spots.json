@@ -11,36 +11,10 @@
   "lat": "37.45194",
   "tideDays": [
    {
-    "dateLabel": "12/19",
-    "dow": "토요일",
-    "isToday": true,
-    "mulddae": 1,
-    "events": [
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "05:35",
-      "val": "229"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "12:01",
-      "val": "647"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "18:12",
-      "val": "273"
-     }
-    ]
-   },
-   {
     "dateLabel": "12/20",
     "dow": "일요일",
-    "isToday": false,
-    "mulddae": 3,
+    "isToday": true,
+    "mulddae": 1,
     "events": [
      {
       "type": "high",
@@ -72,7 +46,7 @@
     "dateLabel": "12/21",
     "dow": "월요일",
     "isToday": false,
-    "mulddae": 6,
+    "mulddae": 4,
     "events": [
      {
       "type": "high",
@@ -104,7 +78,7 @@
     "dateLabel": "12/22",
     "dow": "화요일",
     "isToday": false,
-    "mulddae": 9,
+    "mulddae": 8,
     "events": [
      {
       "type": "high",
@@ -253,14 +227,46 @@
       "val": "899"
      }
     ]
+   },
+   {
+    "dateLabel": "12/27",
+    "dow": "일요일",
+    "isToday": false,
+    "mulddae": 13,
+    "events": [
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "01:13",
+      "val": "84"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "06:58",
+      "val": "780"
+     },
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "13:14",
+      "val": "-12"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "19:30",
+      "val": "886"
+     }
+    ]
    }
   ],
   "yrMax": "986.0",
   "yrMaxDt": "2023-08-04 06:50",
   "yrMin": "-61.0",
   "yrMinDt": "2023-01-24 12:54",
-  "waterTemp": "9.1",
-  "waterTempTime": "2026-12-19 06:11:00"
+  "waterTemp": "8.7",
+  "waterTempTime": "2026-12-20 05:31:00"
  },
  {
   "slug": "평택",
@@ -274,36 +280,10 @@
   "lat": "36.96694",
   "tideDays": [
    {
-    "dateLabel": "12/19",
-    "dow": "토요일",
-    "isToday": true,
-    "mulddae": 1,
-    "events": [
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "05:32",
-      "val": "246"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "11:50",
-      "val": "679"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "18:04",
-      "val": "293"
-     }
-    ]
-   },
-   {
     "dateLabel": "12/20",
     "dow": "일요일",
-    "isToday": false,
-    "mulddae": 3,
+    "isToday": true,
+    "mulddae": 1,
     "events": [
      {
       "type": "high",
@@ -335,7 +315,7 @@
     "dateLabel": "12/21",
     "dow": "월요일",
     "isToday": false,
-    "mulddae": 6,
+    "mulddae": 4,
     "events": [
      {
       "type": "high",
@@ -367,7 +347,7 @@
     "dateLabel": "12/22",
     "dow": "화요일",
     "isToday": false,
-    "mulddae": 9,
+    "mulddae": 8,
     "events": [
      {
       "type": "high",
@@ -399,7 +379,7 @@
     "dateLabel": "12/23",
     "dow": "수요일",
     "isToday": false,
-    "mulddae": 11,
+    "mulddae": 10,
     "events": [
      {
       "type": "high",
@@ -516,14 +496,46 @@
       "val": "923"
      }
     ]
+   },
+   {
+    "dateLabel": "12/27",
+    "dow": "일요일",
+    "isToday": false,
+    "mulddae": 13,
+    "events": [
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "01:06",
+      "val": "110"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "06:44",
+      "val": "804"
+     },
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "13:06",
+      "val": "12"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "19:16",
+      "val": "907"
+     }
+    ]
    }
   ],
   "yrMax": "988.0",
   "yrMaxDt": "2020-10-18 17:29",
   "yrMin": "-21.0",
   "yrMinDt": "2020-03-11 12:14",
-  "waterTemp": "9.2",
-  "waterTempTime": "2026-12-19 06:11:00"
+  "waterTemp": "9.1",
+  "waterTempTime": "2026-12-20 05:31:00"
  },
  {
   "slug": "영광",
@@ -537,42 +549,10 @@
   "lat": "35.42611",
   "tideDays": [
    {
-    "dateLabel": "12/19",
-    "dow": "토요일",
-    "isToday": true,
-    "mulddae": 1,
-    "events": [
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "03:46",
-      "val": "165"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "09:58",
-      "val": "478"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "16:22",
-      "val": "210"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "22:16",
-      "val": "473"
-     }
-    ]
-   },
-   {
     "dateLabel": "12/20",
     "dow": "일요일",
-    "isToday": false,
-    "mulddae": 3,
+    "isToday": true,
+    "mulddae": 1,
     "events": [
      {
       "type": "low",
@@ -604,7 +584,7 @@
     "dateLabel": "12/21",
     "dow": "월요일",
     "isToday": false,
-    "mulddae": 6,
+    "mulddae": 4,
     "events": [
      {
       "type": "low",
@@ -630,7 +610,7 @@
     "dateLabel": "12/22",
     "dow": "화요일",
     "isToday": false,
-    "mulddae": 9,
+    "mulddae": 8,
     "events": [
      {
       "type": "high",
@@ -785,6 +765,32 @@
       "val": "88"
      }
     ]
+   },
+   {
+    "dateLabel": "12/27",
+    "dow": "일요일",
+    "isToday": false,
+    "mulddae": 13,
+    "events": [
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "04:42",
+      "val": "564"
+     },
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "11:07",
+      "val": "9"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "17:21",
+      "val": "662"
+     }
+    ]
    }
   ],
   "yrMax": "728.0",
@@ -804,42 +810,10 @@
   "lat": "33.52750",
   "tideDays": [
    {
-    "dateLabel": "12/19",
-    "dow": "토요일",
-    "isToday": true,
-    "mulddae": 1,
-    "events": [
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "00:11",
-      "val": "88"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "06:39",
-      "val": "196"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "12:37",
-      "val": "120"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "18:15",
-      "val": "194"
-     }
-    ]
-   },
-   {
     "dateLabel": "12/20",
     "dow": "일요일",
-    "isToday": false,
-    "mulddae": 3,
+    "isToday": true,
+    "mulddae": 1,
     "events": [
      {
       "type": "low",
@@ -871,7 +845,7 @@
     "dateLabel": "12/21",
     "dow": "월요일",
     "isToday": false,
-    "mulddae": 6,
+    "mulddae": 4,
     "events": [
      {
       "type": "low",
@@ -903,7 +877,7 @@
     "dateLabel": "12/22",
     "dow": "화요일",
     "isToday": false,
-    "mulddae": 9,
+    "mulddae": 8,
     "events": [
      {
       "type": "low",
@@ -1052,14 +1026,46 @@
       "val": "68"
      }
     ]
+   },
+   {
+    "dateLabel": "12/27",
+    "dow": "일요일",
+    "isToday": false,
+    "mulddae": 12,
+    "events": [
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "00:16",
+      "val": "223"
+     },
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "06:54",
+      "val": "-2"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "13:18",
+      "val": "281"
+     },
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "19:51",
+      "val": "71"
+     }
+    ]
    }
   ],
   "yrMax": "319.0",
   "yrMaxDt": "2013-07-23 23:57",
   "yrMin": "-10.0",
   "yrMinDt": "2013-12-05 06:05",
-  "waterTemp": "18.1",
-  "waterTempTime": "2026-12-19 06:11:00"
+  "waterTemp": "18.0",
+  "waterTempTime": "2026-12-20 05:31:00"
  },
  {
   "slug": "부산",
@@ -1073,42 +1079,10 @@
   "lat": "35.09638",
   "tideDays": [
    {
-    "dateLabel": "12/19",
-    "dow": "토요일",
-    "isToday": true,
-    "mulddae": 1,
-    "events": [
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "03:54",
-      "val": "88"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "09:34",
-      "val": "40"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "15:58",
-      "val": "85"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "22:17",
-      "val": "30"
-     }
-    ]
-   },
-   {
     "dateLabel": "12/20",
     "dow": "일요일",
-    "isToday": false,
-    "mulddae": 3,
+    "isToday": true,
+    "mulddae": 1,
     "events": [
      {
       "type": "high",
@@ -1140,7 +1114,7 @@
     "dateLabel": "12/21",
     "dow": "월요일",
     "isToday": false,
-    "mulddae": 4,
+    "mulddae": 2,
     "events": [
      {
       "type": "high",
@@ -1166,7 +1140,7 @@
     "dateLabel": "12/22",
     "dow": "화요일",
     "isToday": false,
-    "mulddae": 8,
+    "mulddae": 6,
     "events": [
      {
       "type": "low",
@@ -1321,14 +1295,46 @@
       "val": "109"
      }
     ]
+   },
+   {
+    "dateLabel": "12/27",
+    "dow": "일요일",
+    "isToday": false,
+    "mulddae": 13,
+    "events": [
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "04:19",
+      "val": "-3"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "10:50",
+      "val": "127"
+     },
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "16:44",
+      "val": "-1"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "23:12",
+      "val": "105"
+     }
+    ]
    }
   ],
   "yrMax": "171.0",
   "yrMaxDt": "2010-09-07 20:03",
   "yrMin": "-14.0",
   "yrMinDt": "2010-03-30 15:07",
-  "waterTemp": "14.7",
-  "waterTempTime": "2026-12-19 06:11:00"
+  "waterTemp": "14.6",
+  "waterTempTime": "2026-12-20 05:31:00"
  },
  {
   "slug": "묵호",
@@ -1342,138 +1348,10 @@
   "lat": "37.55027",
   "tideDays": [
    {
-    "dateLabel": "12/16",
-    "dow": "수요일",
-    "isToday": true,
-    "mulddae": 4,
-    "events": [
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "00:54",
-      "val": "17"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "06:32",
-      "val": "22"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "14:02",
-      "val": "6"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "21:15",
-      "val": "19"
-     }
-    ]
-   },
-   {
-    "dateLabel": "12/17",
-    "dow": "목요일",
-    "isToday": false,
-    "mulddae": 1,
-    "events": [
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "02:34",
-      "val": "15"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "07:37",
-      "val": "19"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "14:42",
-      "val": "8"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "21:44",
-      "val": "19"
-     }
-    ]
-   },
-   {
-    "dateLabel": "12/18",
-    "dow": "금요일",
-    "isToday": false,
-    "mulddae": 1,
-    "events": [
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "04:08",
-      "val": "12"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "09:08",
-      "val": "17"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "15:28",
-      "val": "10"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "22:11",
-      "val": "21"
-     }
-    ]
-   },
-   {
-    "dateLabel": "12/19",
-    "dow": "토요일",
-    "isToday": false,
-    "mulddae": 3,
-    "events": [
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "05:19",
-      "val": "9"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "11:15",
-      "val": "16"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "16:26",
-      "val": "12"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "22:45",
-      "val": "23"
-     }
-    ]
-   },
-   {
     "dateLabel": "12/20",
     "dow": "일요일",
-    "isToday": false,
-    "mulddae": 6,
+    "isToday": true,
+    "mulddae": 2,
     "events": [
      {
       "type": "low",
@@ -1505,7 +1383,7 @@
     "dateLabel": "12/21",
     "dow": "월요일",
     "isToday": false,
-    "mulddae": 5,
+    "mulddae": 1,
     "events": [
      {
       "type": "low",
@@ -1531,7 +1409,7 @@
     "dateLabel": "12/22",
     "dow": "화요일",
     "isToday": false,
-    "mulddae": 11,
+    "mulddae": 7,
     "events": [
      {
       "type": "high",
@@ -1563,7 +1441,7 @@
     "dateLabel": "12/23",
     "dow": "수요일",
     "isToday": false,
-    "mulddae": 14,
+    "mulddae": 10,
     "events": [
      {
       "type": "high",
@@ -1590,14 +1468,142 @@
       "val": "21"
      }
     ]
+   },
+   {
+    "dateLabel": "12/24",
+    "dow": "목요일",
+    "isToday": false,
+    "mulddae": 12,
+    "events": [
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "01:41",
+      "val": "34"
+     },
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "09:35",
+      "val": "-2"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "17:17",
+      "val": "24"
+     },
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "20:44",
+      "val": "21"
+     }
+    ]
+   },
+   {
+    "dateLabel": "12/25",
+    "dow": "금요일",
+    "isToday": false,
+    "mulddae": 14,
+    "events": [
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "02:31",
+      "val": "36"
+     },
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "10:25",
+      "val": "-3"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "17:57",
+      "val": "24"
+     },
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "21:25",
+      "val": "21"
+     }
+    ]
+   },
+   {
+    "dateLabel": "12/26",
+    "dow": "토요일",
+    "isToday": false,
+    "mulddae": 14,
+    "events": [
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "03:24",
+      "val": "37"
+     },
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "11:16",
+      "val": "-2"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "18:37",
+      "val": "23"
+     },
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "22:13",
+      "val": "20"
+     }
+    ]
+   },
+   {
+    "dateLabel": "12/27",
+    "dow": "일요일",
+    "isToday": false,
+    "mulddae": 13,
+    "events": [
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "04:16",
+      "val": "36"
+     },
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "12:05",
+      "val": "-1"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "19:12",
+      "val": "22"
+     },
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "23:13",
+      "val": "18"
+     }
+    ]
    }
   ],
   "yrMax": "62.0",
   "yrMaxDt": "2014-08-11 14:51",
   "yrMin": "-12.0",
   "yrMinDt": "2014-02-15 10:00",
-  "waterTemp": "11.5",
-  "waterTempTime": "2026-12-19 06:11:00"
+  "waterTemp": "11.3",
+  "waterTempTime": "2026-12-20 05:31:00"
  },
  {
   "slug": "목포",
@@ -1865,8 +1871,8 @@
   "yrMaxDt": "2005-07-23 03:42",
   "yrMin": "-94.0",
   "yrMinDt": "2005-02-10 08:15",
-  "waterTemp": "12.5",
-  "waterTempTime": "2026-12-19 06:11:00"
+  "waterTemp": "12.0",
+  "waterTempTime": "2026-12-20 05:31:00"
  },
  {
   "slug": "안산",
@@ -2134,8 +2140,8 @@
   "yrMaxDt": "2026-07-17 06:40",
   "yrMin": "-21.0",
   "yrMinDt": "2026-01-05 12:04",
-  "waterTemp": "7.6",
-  "waterTempTime": "2026-12-19 06:11:00"
+  "waterTemp": "6.6",
+  "waterTempTime": "2026-12-20 05:31:00"
  },
  {
   "slug": "서귀포",
@@ -2149,41 +2155,9 @@
   "lat": "33.24000",
   "tideDays": [
    {
-    "dateLabel": "12/19",
-    "dow": "토요일",
-    "isToday": true,
-    "mulddae": 3,
-    "events": [
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "05:26",
-      "val": "195"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "11:15",
-      "val": "118"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "17:08",
-      "val": "202"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "23:56",
-      "val": "68"
-     }
-    ]
-   },
-   {
     "dateLabel": "12/20",
     "dow": "일요일",
-    "isToday": false,
+    "isToday": true,
     "mulddae": 1,
     "events": [
      {
@@ -2397,6 +2371,32 @@
       "val": "238"
      }
     ]
+   },
+   {
+    "dateLabel": "12/27",
+    "dow": "일요일",
+    "isToday": false,
+    "mulddae": 12,
+    "events": [
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "05:46",
+      "val": "-11"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "12:28",
+      "val": "299"
+     },
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "18:46",
+      "val": "74"
+     }
+    ]
    }
   ],
   "yrMax": "340.0",
@@ -2404,7 +2404,7 @@
   "yrMin": "-11.0",
   "yrMinDt": "2009-02-11 04:49",
   "waterTemp": "19.2",
-  "waterTempTime": "2026-12-19 06:12:00"
+  "waterTempTime": "2026-12-20 05:31:00"
  },
  {
   "slug": "후포",
@@ -2418,42 +2418,10 @@
   "lat": "36.67750",
   "tideDays": [
    {
-    "dateLabel": "12/19",
-    "dow": "토요일",
-    "isToday": true,
-    "mulddae": 1,
-    "events": [
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "05:42",
-      "val": "7"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "11:57",
-      "val": "13"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "16:49",
-      "val": "10"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "22:42",
-      "val": "16"
-     }
-    ]
-   },
-   {
     "dateLabel": "12/20",
     "dow": "일요일",
-    "isToday": false,
-    "mulddae": 3,
+    "isToday": true,
+    "mulddae": 1,
     "events": [
      {
       "type": "low",
@@ -2485,7 +2453,7 @@
     "dateLabel": "12/21",
     "dow": "월요일",
     "isToday": false,
-    "mulddae": 6,
+    "mulddae": 5,
     "events": [
      {
       "type": "low",
@@ -2517,7 +2485,7 @@
     "dateLabel": "12/22",
     "dow": "화요일",
     "isToday": false,
-    "mulddae": 7,
+    "mulddae": 5,
     "events": [
      {
       "type": "low",
@@ -2543,7 +2511,7 @@
     "dateLabel": "12/23",
     "dow": "수요일",
     "isToday": false,
-    "mulddae": 11,
+    "mulddae": 10,
     "events": [
      {
       "type": "high",
@@ -2666,14 +2634,46 @@
       "val": "17"
      }
     ]
+   },
+   {
+    "dateLabel": "12/27",
+    "dow": "일요일",
+    "isToday": false,
+    "mulddae": 13,
+    "events": [
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "04:19",
+      "val": "28"
+     },
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "12:35",
+      "val": "-1"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "20:28",
+      "val": "17"
+     },
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "23:06",
+      "val": "16"
+     }
+    ]
    }
   ],
   "yrMax": "65.0",
   "yrMaxDt": "2026-08-13 14:58",
   "yrMin": "-11.0",
   "yrMinDt": "2026-02-26 05:34",
-  "waterTemp": "13.2",
-  "waterTempTime": "2026-12-19 06:11:00"
+  "waterTemp": "13.5",
+  "waterTempTime": "2026-12-20 00:47:00"
  },
  {
   "slug": "속초",
@@ -2687,42 +2687,10 @@
   "lat": "38.20722",
   "tideDays": [
    {
-    "dateLabel": "12/19",
-    "dow": "토요일",
-    "isToday": true,
-    "mulddae": 1,
-    "events": [
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "05:11",
-      "val": "7"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "10:52",
-      "val": "14"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "16:14",
-      "val": "9"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "22:39",
-      "val": "21"
-     }
-    ]
-   },
-   {
     "dateLabel": "12/20",
     "dow": "일요일",
-    "isToday": false,
-    "mulddae": 4,
+    "isToday": true,
+    "mulddae": 3,
     "events": [
      {
       "type": "low",
@@ -2754,7 +2722,7 @@
     "dateLabel": "12/21",
     "dow": "월요일",
     "isToday": false,
-    "mulddae": 2,
+    "mulddae": 1,
     "events": [
      {
       "type": "low",
@@ -2780,7 +2748,7 @@
     "dateLabel": "12/22",
     "dow": "화요일",
     "isToday": false,
-    "mulddae": 8,
+    "mulddae": 7,
     "events": [
      {
       "type": "high",
@@ -2844,7 +2812,7 @@
     "dateLabel": "12/24",
     "dow": "목요일",
     "isToday": false,
-    "mulddae": 13,
+    "mulddae": 12,
     "events": [
      {
       "type": "high",
@@ -2935,14 +2903,46 @@
       "val": "12"
      }
     ]
+   },
+   {
+    "dateLabel": "12/27",
+    "dow": "일요일",
+    "isToday": false,
+    "mulddae": 12,
+    "events": [
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "04:20",
+      "val": "30"
+     },
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "12:04",
+      "val": "-9"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "19:00",
+      "val": "16"
+     },
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "23:18",
+      "val": "11"
+     }
+    ]
    }
   ],
   "yrMax": "95.0",
   "yrMaxDt": "2023-08-11 10:31",
   "yrMin": "-8.0",
   "yrMinDt": "2023-03-05 09:02",
-  "waterTemp": "13.0",
-  "waterTempTime": "2026-12-19 06:12:00"
+  "waterTemp": "12.8",
+  "waterTempTime": "2026-12-20 05:34:00"
  },
  {
   "slug": "울릉도",
@@ -2956,42 +2956,10 @@
   "lat": "37.49138",
   "tideDays": [
    {
-    "dateLabel": "12/19",
-    "dow": "토요일",
-    "isToday": true,
-    "mulddae": 1,
-    "events": [
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "04:41",
-      "val": "5"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "10:22",
-      "val": "10"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "15:20",
-      "val": "7"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "21:57",
-      "val": "17"
-     }
-    ]
-   },
-   {
     "dateLabel": "12/20",
     "dow": "일요일",
-    "isToday": false,
-    "mulddae": 4,
+    "isToday": true,
+    "mulddae": 1,
     "events": [
      {
       "type": "low",
@@ -3023,7 +2991,7 @@
     "dateLabel": "12/21",
     "dow": "월요일",
     "isToday": false,
-    "mulddae": 7,
+    "mulddae": 5,
     "events": [
      {
       "type": "low",
@@ -3055,7 +3023,7 @@
     "dateLabel": "12/22",
     "dow": "화요일",
     "isToday": false,
-    "mulddae": 5,
+    "mulddae": 2,
     "events": [
      {
       "type": "low",
@@ -3081,7 +3049,7 @@
     "dateLabel": "12/23",
     "dow": "수요일",
     "isToday": false,
-    "mulddae": 10,
+    "mulddae": 9,
     "events": [
      {
       "type": "high",
@@ -3113,7 +3081,7 @@
     "dateLabel": "12/24",
     "dow": "목요일",
     "isToday": false,
-    "mulddae": 12,
+    "mulddae": 11,
     "events": [
      {
       "type": "high",
@@ -3192,14 +3160,46 @@
       "val": "-9"
      }
     ]
+   },
+   {
+    "dateLabel": "12/27",
+    "dow": "일요일",
+    "isToday": false,
+    "mulddae": 13,
+    "events": [
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "03:34",
+      "val": "27"
+     },
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "11:43",
+      "val": "-8"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "19:12",
+      "val": "12"
+     },
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "21:37",
+      "val": "11"
+     }
+    ]
    }
   ],
   "yrMax": "76.0",
   "yrMaxDt": "2020-01-08 00:09",
   "yrMin": "-1.0",
   "yrMinDt": "2020-12-01 10:00",
-  "waterTemp": "13.3",
-  "waterTempTime": "2026-12-19 06:12:00"
+  "waterTemp": "12.2",
+  "waterTempTime": "2026-12-20 05:34:00"
  },
  {
   "slug": "통영",
@@ -3213,42 +3213,10 @@
   "lat": "34.82777",
   "tideDays": [
    {
-    "dateLabel": "12/19",
-    "dow": "토요일",
-    "isToday": true,
-    "mulddae": 1,
-    "events": [
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "04:22",
-      "val": "184"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "10:04",
-      "val": "97"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "16:23",
-      "val": "182"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "22:48",
-      "val": "67"
-     }
-    ]
-   },
-   {
     "dateLabel": "12/20",
     "dow": "일요일",
-    "isToday": false,
-    "mulddae": 3,
+    "isToday": true,
+    "mulddae": 2,
     "events": [
      {
       "type": "high",
@@ -3280,7 +3248,7 @@
     "dateLabel": "12/21",
     "dow": "월요일",
     "isToday": false,
-    "mulddae": 3,
+    "mulddae": 1,
     "events": [
      {
       "type": "high",
@@ -3306,7 +3274,7 @@
     "dateLabel": "12/22",
     "dow": "화요일",
     "isToday": false,
-    "mulddae": 8,
+    "mulddae": 7,
     "events": [
      {
       "type": "low",
@@ -3338,7 +3306,7 @@
     "dateLabel": "12/23",
     "dow": "수요일",
     "isToday": false,
-    "mulddae": 11,
+    "mulddae": 10,
     "events": [
      {
       "type": "low",
@@ -3461,14 +3429,46 @@
       "val": "222"
      }
     ]
+   },
+   {
+    "dateLabel": "12/27",
+    "dow": "일요일",
+    "isToday": false,
+    "mulddae": 13,
+    "events": [
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "04:45",
+      "val": "-4"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "11:25",
+      "val": "273"
+     },
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "17:23",
+      "val": "35"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "23:33",
+      "val": "216"
+     }
+    ]
    }
   ],
   "yrMax": "325.0",
   "yrMaxDt": "2026-08-12 21:09",
   "yrMin": "-6.0",
   "yrMinDt": "2026-02-04 04:09",
-  "waterTemp": "13.4",
-  "waterTempTime": "2026-12-19 06:11:00"
+  "waterTemp": "13.2",
+  "waterTempTime": "2026-12-20 05:34:00"
  },
  {
   "slug": "여수",
@@ -3482,41 +3482,9 @@
   "lat": "34.74722",
   "tideDays": [
    {
-    "dateLabel": "12/19",
-    "dow": "토요일",
-    "isToday": true,
-    "mulddae": 1,
-    "events": [
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "04:34",
-      "val": "229"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "10:24",
-      "val": "125"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "16:42",
-      "val": "227"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "23:05",
-      "val": "88"
-     }
-    ]
-   },
-   {
     "dateLabel": "12/20",
     "dow": "일요일",
-    "isToday": false,
+    "isToday": true,
     "mulddae": 1,
     "events": [
      {
@@ -3730,14 +3698,46 @@
       "val": "286"
      }
     ]
+   },
+   {
+    "dateLabel": "12/27",
+    "dow": "일요일",
+    "isToday": false,
+    "mulddae": 13,
+    "events": [
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "05:00",
+      "val": "2"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "11:38",
+      "val": "353"
+     },
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "17:40",
+      "val": "52"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "23:46",
+      "val": "278"
+     }
+    ]
    }
   ],
   "yrMax": "394.0",
   "yrMaxDt": "2015-08-30 21:53",
   "yrMin": "-24.0",
   "yrMinDt": "2015-02-20 03:36",
-  "waterTemp": "12.1",
-  "waterTempTime": "2026-12-19 06:11:00"
+  "waterTemp": "12.2",
+  "waterTempTime": "2026-12-20 05:33:00"
  },
  {
   "slug": "대산",
@@ -3751,42 +3751,10 @@
   "lat": "37.00750",
   "tideDays": [
    {
-    "dateLabel": "12/19",
-    "dow": "토요일",
-    "isToday": true,
-    "mulddae": 1,
-    "events": [
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "05:21",
-      "val": "203"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "11:47",
-      "val": "578"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "17:55",
-      "val": "258"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "23:55",
-      "val": "573"
-     }
-    ]
-   },
-   {
     "dateLabel": "12/20",
     "dow": "일요일",
-    "isToday": false,
-    "mulddae": 3,
+    "isToday": true,
+    "mulddae": 1,
     "events": [
      {
       "type": "low",
@@ -3812,7 +3780,7 @@
     "dateLabel": "12/21",
     "dow": "월요일",
     "isToday": false,
-    "mulddae": 6,
+    "mulddae": 4,
     "events": [
      {
       "type": "high",
@@ -3844,7 +3812,7 @@
     "dateLabel": "12/22",
     "dow": "화요일",
     "isToday": false,
-    "mulddae": 8,
+    "mulddae": 7,
     "events": [
      {
       "type": "high",
@@ -3876,7 +3844,7 @@
     "dateLabel": "12/23",
     "dow": "수요일",
     "isToday": false,
-    "mulddae": 11,
+    "mulddae": 10,
     "events": [
      {
       "type": "high",
@@ -3908,7 +3876,7 @@
     "dateLabel": "12/24",
     "dow": "목요일",
     "isToday": false,
-    "mulddae": 13,
+    "mulddae": 12,
     "events": [
      {
       "type": "high",
@@ -3993,14 +3961,46 @@
       "val": "820"
      }
     ]
+   },
+   {
+    "dateLabel": "12/27",
+    "dow": "일요일",
+    "isToday": false,
+    "mulddae": 13,
+    "events": [
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "00:47",
+      "val": "95"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "06:28",
+      "val": "689"
+     },
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "12:43",
+      "val": "-4"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "19:04",
+      "val": "804"
+     }
+    ]
    }
   ],
   "yrMax": "858.0",
   "yrMaxDt": "2026-07-17 06:30",
   "yrMin": "-6.0",
   "yrMinDt": "2026-01-05 11:45",
-  "waterTemp": "10.7",
-  "waterTempTime": "2026-12-19 06:12:00"
+  "waterTemp": "10.1",
+  "waterTempTime": "2026-12-20 05:33:00"
  },
  {
   "slug": "군산",
@@ -4268,8 +4268,8 @@
   "yrMaxDt": "2005-08-22 04:56",
   "yrMin": "-42.0",
   "yrMinDt": "2005-02-10 10:42",
-  "waterTemp": "10.4",
-  "waterTempTime": "2026-12-19 06:11:00"
+  "waterTemp": "9.9",
+  "waterTempTime": "2026-12-20 05:34:00"
  },
  {
   "slug": "울산",
@@ -4283,42 +4283,10 @@
   "lat": "35.50194",
   "tideDays": [
    {
-    "dateLabel": "12/19",
-    "dow": "토요일",
-    "isToday": true,
-    "mulddae": 1,
-    "events": [
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "02:53",
-      "val": "37"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "08:44",
-      "val": "16"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "15:13",
-      "val": "36"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "21:20",
-      "val": "17"
-     }
-    ]
-   },
-   {
     "dateLabel": "12/20",
     "dow": "일요일",
-    "isToday": false,
-    "mulddae": 3,
+    "isToday": true,
+    "mulddae": 1,
     "events": [
      {
       "type": "high",
@@ -4350,7 +4318,7 @@
     "dateLabel": "12/21",
     "dow": "월요일",
     "isToday": false,
-    "mulddae": 5,
+    "mulddae": 4,
     "events": [
      {
       "type": "high",
@@ -4382,7 +4350,7 @@
     "dateLabel": "12/22",
     "dow": "화요일",
     "isToday": false,
-    "mulddae": 9,
+    "mulddae": 8,
     "events": [
      {
       "type": "high",
@@ -4408,7 +4376,7 @@
     "dateLabel": "12/23",
     "dow": "수요일",
     "isToday": false,
-    "mulddae": 11,
+    "mulddae": 10,
     "events": [
      {
       "type": "low",
@@ -4440,7 +4408,7 @@
     "dateLabel": "12/24",
     "dow": "목요일",
     "isToday": false,
-    "mulddae": 13,
+    "mulddae": 12,
     "events": [
      {
       "type": "low",
@@ -4531,6 +4499,38 @@
       "val": "52"
      }
     ]
+   },
+   {
+    "dateLabel": "12/27",
+    "dow": "일요일",
+    "isToday": false,
+    "mulddae": 14,
+    "events": [
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "03:34",
+      "val": "14"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "09:50",
+      "val": "54"
+     },
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "15:51",
+      "val": "-4"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "22:46",
+      "val": "49"
+     }
+    ]
    }
   ],
   "yrMax": "119.0",
@@ -4538,7 +4538,7 @@
   "yrMin": "-18.0",
   "yrMinDt": "2012-04-09 02:38",
   "waterTemp": "15.7",
-  "waterTempTime": "2026-12-19 06:11:00"
+  "waterTempTime": "2026-12-20 05:34:00"
  },
  {
   "slug": "추자도",
@@ -4552,42 +4552,10 @@
   "lat": "33.96194",
   "tideDays": [
    {
-    "dateLabel": "12/19",
-    "dow": "토요일",
-    "isToday": true,
-    "mulddae": 1,
-    "events": [
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "00:25",
-      "val": "94"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "06:59",
-      "val": "234"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "12:55",
-      "val": "131"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "18:43",
-      "val": "228"
-     }
-    ]
-   },
-   {
     "dateLabel": "12/20",
     "dow": "일요일",
-    "isToday": false,
-    "mulddae": 3,
+    "isToday": true,
+    "mulddae": 1,
     "events": [
      {
       "type": "low",
@@ -4619,7 +4587,7 @@
     "dateLabel": "12/21",
     "dow": "월요일",
     "isToday": false,
-    "mulddae": 6,
+    "mulddae": 4,
     "events": [
      {
       "type": "low",
@@ -4651,7 +4619,7 @@
     "dateLabel": "12/22",
     "dow": "화요일",
     "isToday": false,
-    "mulddae": 9,
+    "mulddae": 8,
     "events": [
      {
       "type": "low",
@@ -4800,14 +4768,46 @@
       "val": "62"
      }
     ]
+   },
+   {
+    "dateLabel": "12/27",
+    "dow": "일요일",
+    "isToday": false,
+    "mulddae": 12,
+    "events": [
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "00:42",
+      "val": "257"
+     },
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "07:11",
+      "val": "-15"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "13:44",
+      "val": "330"
+     },
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "20:07",
+      "val": "66"
+     }
+    ]
    }
   ],
   "yrMax": "350.0",
   "yrMaxDt": "",
   "yrMin": "-32.0",
   "yrMinDt": "2008-12-14 05:43",
-  "waterTemp": "14.9",
-  "waterTempTime": "2026-12-19 06:11:00"
+  "waterTemp": "14.5",
+  "waterTempTime": "2026-12-20 05:34:00"
  },
  {
   "slug": "성산포",
@@ -4821,132 +4821,10 @@
   "lat": "33.47472",
   "tideDays": [
    {
-    "dateLabel": "12/16",
-    "dow": "수요일",
-    "isToday": true,
-    "mulddae": 4,
-    "events": [
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "01:35",
-      "val": "155"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "07:39",
-      "val": "73"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "14:25",
-      "val": "184"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "21:14",
-      "val": "92"
-     }
-    ]
-   },
-   {
-    "dateLabel": "12/17",
-    "dow": "목요일",
-    "isToday": false,
-    "mulddae": 3,
-    "events": [
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "02:44",
-      "val": "150"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "08:38",
-      "val": "87"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "15:11",
-      "val": "176"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "22:11",
-      "val": "83"
-     }
-    ]
-   },
-   {
-    "dateLabel": "12/18",
-    "dow": "금요일",
-    "isToday": false,
-    "mulddae": 3,
-    "events": [
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "04:06",
-      "val": "153"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "09:54",
-      "val": "97"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "16:07",
-      "val": "170"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "23:07",
-      "val": "69"
-     }
-    ]
-   },
-   {
-    "dateLabel": "12/19",
-    "dow": "토요일",
-    "isToday": false,
-    "mulddae": 1,
-    "events": [
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "05:28",
-      "val": "163"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "11:21",
-      "val": "100"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "17:08",
-      "val": "168"
-     }
-    ]
-   },
-   {
     "dateLabel": "12/20",
     "dow": "일요일",
-    "isToday": false,
-    "mulddae": 5,
+    "isToday": true,
+    "mulddae": 1,
     "events": [
      {
       "type": "low",
@@ -4978,7 +4856,7 @@
     "dateLabel": "12/21",
     "dow": "월요일",
     "isToday": false,
-    "mulddae": 8,
+    "mulddae": 4,
     "events": [
      {
       "type": "low",
@@ -5010,7 +4888,7 @@
     "dateLabel": "12/22",
     "dow": "화요일",
     "isToday": false,
-    "mulddae": 11,
+    "mulddae": 8,
     "events": [
      {
       "type": "low",
@@ -5042,7 +4920,7 @@
     "dateLabel": "12/23",
     "dow": "수요일",
     "isToday": false,
-    "mulddae": 14,
+    "mulddae": 11,
     "events": [
      {
       "type": "low",
@@ -5069,14 +4947,136 @@
       "val": "188"
      }
     ]
+   },
+   {
+    "dateLabel": "12/24",
+    "dow": "목요일",
+    "isToday": false,
+    "mulddae": 13,
+    "events": [
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "03:23",
+      "val": "-23"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "10:10",
+      "val": "260"
+     },
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "16:30",
+      "val": "58"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "21:48",
+      "val": "195"
+     }
+    ]
+   },
+   {
+    "dateLabel": "12/25",
+    "dow": "금요일",
+    "isToday": false,
+    "mulddae": 14,
+    "events": [
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "04:12",
+      "val": "-31"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "10:57",
+      "val": "266"
+     },
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "17:17",
+      "val": "55"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "22:37",
+      "val": "199"
+     }
+    ]
+   },
+   {
+    "dateLabel": "12/26",
+    "dow": "토요일",
+    "isToday": false,
+    "mulddae": 14,
+    "events": [
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "05:01",
+      "val": "-30"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "11:43",
+      "val": "263"
+     },
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "18:03",
+      "val": "55"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "23:25",
+      "val": "198"
+     }
+    ]
+   },
+   {
+    "dateLabel": "12/27",
+    "dow": "일요일",
+    "isToday": false,
+    "mulddae": 12,
+    "events": [
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "05:49",
+      "val": "-18"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "12:26",
+      "val": "251"
+     },
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "18:49",
+      "val": "59"
+     }
+    ]
    }
   ],
   "yrMax": "290.0",
   "yrMaxDt": "2026-08-12 22:02",
   "yrMin": "-23.0",
   "yrMinDt": "2026-02-03 04:39",
-  "waterTemp": "16.0",
-  "waterTempTime": "2026-12-19 06:11:00"
+  "waterTemp": "14.5",
+  "waterTempTime": "2026-12-20 05:34:00"
  },
  {
   "slug": "모슬포",
@@ -5090,36 +5090,10 @@
   "lat": "33.21444",
   "tideDays": [
    {
-    "dateLabel": "12/19",
-    "dow": "토요일",
-    "isToday": true,
-    "mulddae": 1,
-    "events": [
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "06:19",
-      "val": "183"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "12:13",
-      "val": "108"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "17:55",
-      "val": "184"
-     }
-    ]
-   },
-   {
     "dateLabel": "12/20",
     "dow": "일요일",
-    "isToday": false,
-    "mulddae": 5,
+    "isToday": true,
+    "mulddae": 1,
     "events": [
      {
       "type": "low",
@@ -5151,7 +5125,7 @@
     "dateLabel": "12/21",
     "dow": "월요일",
     "isToday": false,
-    "mulddae": 7,
+    "mulddae": 4,
     "events": [
      {
       "type": "low",
@@ -5183,7 +5157,7 @@
     "dateLabel": "12/22",
     "dow": "화요일",
     "isToday": false,
-    "mulddae": 9,
+    "mulddae": 7,
     "events": [
      {
       "type": "low",
@@ -5215,7 +5189,7 @@
     "dateLabel": "12/23",
     "dow": "수요일",
     "isToday": false,
-    "mulddae": 11,
+    "mulddae": 10,
     "events": [
      {
       "type": "low",
@@ -5332,14 +5306,46 @@
       "val": "58"
      }
     ]
+   },
+   {
+    "dateLabel": "12/27",
+    "dow": "일요일",
+    "isToday": false,
+    "mulddae": 12,
+    "events": [
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "00:01",
+      "val": "219"
+     },
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "06:26",
+      "val": "-24"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "13:09",
+      "val": "278"
+     },
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "19:25",
+      "val": "57"
+     }
+    ]
    }
   ],
   "yrMax": "315.0",
   "yrMaxDt": "2026-08-12 22:55",
   "yrMin": "-26.0",
   "yrMinDt": "2026-01-04 04:38",
-  "waterTemp": "18.8",
-  "waterTempTime": "2026-12-16 17:42:00"
+  "waterTemp": "17.6",
+  "waterTempTime": "2026-12-20 05:34:00"
  },
  {
   "slug": "장항",
@@ -5353,42 +5359,10 @@
   "lat": "36.00694",
   "tideDays": [
    {
-    "dateLabel": "12/19",
-    "dow": "토요일",
-    "isToday": true,
-    "mulddae": 1,
-    "events": [
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "04:31",
-      "val": "177"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "10:25",
-      "val": "518"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "17:06",
-      "val": "226"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "22:41",
-      "val": "517"
-     }
-    ]
-   },
-   {
     "dateLabel": "12/20",
     "dow": "일요일",
-    "isToday": false,
-    "mulddae": 3,
+    "isToday": true,
+    "mulddae": 1,
     "events": [
      {
       "type": "low",
@@ -5420,7 +5394,7 @@
     "dateLabel": "12/21",
     "dow": "월요일",
     "isToday": false,
-    "mulddae": 6,
+    "mulddae": 4,
     "events": [
      {
       "type": "low",
@@ -5446,7 +5420,7 @@
     "dateLabel": "12/22",
     "dow": "화요일",
     "isToday": false,
-    "mulddae": 9,
+    "mulddae": 8,
     "events": [
      {
       "type": "high",
@@ -5595,6 +5569,38 @@
       "val": "728"
      }
     ]
+   },
+   {
+    "dateLabel": "12/27",
+    "dow": "일요일",
+    "isToday": false,
+    "mulddae": 13,
+    "events": [
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "00:09",
+      "val": "73"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "05:08",
+      "val": "612"
+     },
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "12:07",
+      "val": "-1"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "17:48",
+      "val": "714"
+     }
+    ]
    }
   ],
   "yrMax": "777.0",
@@ -5614,42 +5620,10 @@
   "lat": "36.40638",
   "tideDays": [
    {
-    "dateLabel": "12/19",
-    "dow": "토요일",
-    "isToday": true,
-    "mulddae": 1,
-    "events": [
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "04:35",
-      "val": "199"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "10:37",
-      "val": "546"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "17:08",
-      "val": "246"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "22:54",
-      "val": "544"
-     }
-    ]
-   },
-   {
     "dateLabel": "12/20",
     "dow": "일요일",
-    "isToday": false,
-    "mulddae": 3,
+    "isToday": true,
+    "mulddae": 1,
     "events": [
      {
       "type": "low",
@@ -5675,7 +5649,7 @@
     "dateLabel": "12/21",
     "dow": "월요일",
     "isToday": false,
-    "mulddae": 6,
+    "mulddae": 4,
     "events": [
      {
       "type": "high",
@@ -5707,7 +5681,7 @@
     "dateLabel": "12/22",
     "dow": "화요일",
     "isToday": false,
-    "mulddae": 9,
+    "mulddae": 8,
     "events": [
      {
       "type": "high",
@@ -5856,14 +5830,46 @@
       "val": "754"
      }
     ]
+   },
+   {
+    "dateLabel": "12/27",
+    "dow": "일요일",
+    "isToday": false,
+    "mulddae": 13,
+    "events": [
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "00:14",
+      "val": "96"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "05:19",
+      "val": "638"
+     },
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "12:12",
+      "val": "19"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "17:58",
+      "val": "737"
+     }
+    ]
    }
   ],
   "yrMax": "825.0",
   "yrMaxDt": "2010-08-13 05:14",
   "yrMin": "-19.0",
   "yrMinDt": "2010-02-01 11:38",
-  "waterTemp": "12.1",
-  "waterTempTime": "2026-12-19 06:14:00"
+  "waterTemp": "11.7",
+  "waterTempTime": "2026-12-20 05:34:00"
  },
  {
   "slug": "고흥발포",
@@ -5877,41 +5883,9 @@
   "lat": "34.48111",
   "tideDays": [
    {
-    "dateLabel": "12/19",
-    "dow": "토요일",
-    "isToday": true,
-    "mulddae": 2,
-    "events": [
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "05:00",
-      "val": "243"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "11:03",
-      "val": "132"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "17:01",
-      "val": "240"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "23:36",
-      "val": "83"
-     }
-    ]
-   },
-   {
     "dateLabel": "12/20",
     "dow": "일요일",
-    "isToday": false,
+    "isToday": true,
     "mulddae": 1,
     "events": [
      {
@@ -6125,14 +6099,40 @@
       "val": "298"
      }
     ]
+   },
+   {
+    "dateLabel": "12/27",
+    "dow": "일요일",
+    "isToday": false,
+    "mulddae": 13,
+    "events": [
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "05:32",
+      "val": "-12"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "12:02",
+      "val": "380"
+     },
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "18:26",
+      "val": "54"
+     }
+    ]
    }
   ],
   "yrMax": "418.0",
   "yrMaxDt": "2026-08-12 21:42",
   "yrMin": "-17.0",
   "yrMinDt": "2026-02-03 04:22",
-  "waterTemp": "11.6",
-  "waterTempTime": "2026-12-19 06:15:00"
+  "waterTemp": "10.8",
+  "waterTempTime": "2026-12-20 05:36:00"
  },
  {
   "slug": "완도",
@@ -6146,36 +6146,10 @@
   "lat": "34.31555",
   "tideDays": [
    {
-    "dateLabel": "12/19",
-    "dow": "토요일",
-    "isToday": true,
-    "mulddae": 1,
-    "events": [
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "05:43",
-      "val": "260"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "11:54",
-      "val": "142"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "17:38",
-      "val": "258"
-     }
-    ]
-   },
-   {
     "dateLabel": "12/20",
     "dow": "일요일",
-    "isToday": false,
-    "mulddae": 5,
+    "isToday": true,
+    "mulddae": 1,
     "events": [
      {
       "type": "low",
@@ -6207,7 +6181,7 @@
     "dateLabel": "12/21",
     "dow": "월요일",
     "isToday": false,
-    "mulddae": 7,
+    "mulddae": 4,
     "events": [
      {
       "type": "low",
@@ -6239,7 +6213,7 @@
     "dateLabel": "12/22",
     "dow": "화요일",
     "isToday": false,
-    "mulddae": 9,
+    "mulddae": 7,
     "events": [
      {
       "type": "low",
@@ -6271,7 +6245,7 @@
     "dateLabel": "12/23",
     "dow": "수요일",
     "isToday": false,
-    "mulddae": 11,
+    "mulddae": 10,
     "events": [
      {
       "type": "low",
@@ -6394,14 +6368,40 @@
       "val": "304"
      }
     ]
+   },
+   {
+    "dateLabel": "12/27",
+    "dow": "일요일",
+    "isToday": false,
+    "mulddae": 12,
+    "events": [
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "06:22",
+      "val": "-10"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "12:38",
+      "val": "385"
+     },
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "19:18",
+      "val": "65"
+     }
+    ]
    }
   ],
   "yrMax": "427.0",
   "yrMaxDt": "2007-10-27 10:34",
   "yrMin": "-20.0",
   "yrMinDt": "2007-02-19 05:23",
-  "waterTemp": "12.6",
-  "waterTempTime": "2026-12-19 06:13:00"
+  "waterTemp": "12.1",
+  "waterTempTime": "2026-12-20 05:34:00"
  },
  {
   "slug": "진도",
@@ -6415,42 +6415,10 @@
   "lat": "34.37777",
   "tideDays": [
    {
-    "dateLabel": "12/19",
-    "dow": "토요일",
-    "isToday": true,
-    "mulddae": 1,
-    "events": [
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "00:30",
-      "val": "86"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "06:55",
-      "val": "263"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "12:59",
-      "val": "132"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "18:44",
-      "val": "258"
-     }
-    ]
-   },
-   {
     "dateLabel": "12/20",
     "dow": "일요일",
-    "isToday": false,
-    "mulddae": 3,
+    "isToday": true,
+    "mulddae": 1,
     "events": [
      {
       "type": "low",
@@ -6482,7 +6450,7 @@
     "dateLabel": "12/21",
     "dow": "월요일",
     "isToday": false,
-    "mulddae": 6,
+    "mulddae": 4,
     "events": [
      {
       "type": "low",
@@ -6514,7 +6482,7 @@
     "dateLabel": "12/22",
     "dow": "화요일",
     "isToday": false,
-    "mulddae": 9,
+    "mulddae": 7,
     "events": [
      {
       "type": "low",
@@ -6546,7 +6514,7 @@
     "dateLabel": "12/23",
     "dow": "수요일",
     "isToday": false,
-    "mulddae": 11,
+    "mulddae": 10,
     "events": [
      {
       "type": "low",
@@ -6663,14 +6631,46 @@
       "val": "46"
      }
     ]
+   },
+   {
+    "dateLabel": "12/27",
+    "dow": "일요일",
+    "isToday": false,
+    "mulddae": 12,
+    "events": [
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "00:45",
+      "val": "297"
+     },
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "07:20",
+      "val": "-33"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "13:38",
+      "val": "383"
+     },
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "20:15",
+      "val": "51"
+     }
+    ]
    }
   ],
   "yrMax": "423.0",
   "yrMaxDt": "2026-08-11 22:52",
   "yrMin": "-32.0",
   "yrMinDt": "2026-01-05 06:21",
-  "waterTemp": "12.8",
-  "waterTempTime": "2026-12-16 17:42:00"
+  "waterTemp": "10.2",
+  "waterTempTime": "2026-12-20 05:35:00"
  },
  {
   "slug": "거제도",
@@ -6684,42 +6684,10 @@
   "lat": "34.80138",
   "tideDays": [
    {
-    "dateLabel": "12/19",
-    "dow": "토요일",
-    "isToday": true,
-    "mulddae": 1,
-    "events": [
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "04:07",
-      "val": "131"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "09:49",
-      "val": "59"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "16:10",
-      "val": "130"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "22:32",
-      "val": "39"
-     }
-    ]
-   },
-   {
     "dateLabel": "12/20",
     "dow": "일요일",
-    "isToday": false,
-    "mulddae": 3,
+    "isToday": true,
+    "mulddae": 1,
     "events": [
      {
       "type": "high",
@@ -6751,7 +6719,7 @@
     "dateLabel": "12/21",
     "dow": "월요일",
     "isToday": false,
-    "mulddae": 4,
+    "mulddae": 1,
     "events": [
      {
       "type": "high",
@@ -6777,7 +6745,7 @@
     "dateLabel": "12/22",
     "dow": "화요일",
     "isToday": false,
-    "mulddae": 8,
+    "mulddae": 6,
     "events": [
      {
       "type": "low",
@@ -6809,7 +6777,7 @@
     "dateLabel": "12/23",
     "dow": "수요일",
     "isToday": false,
-    "mulddae": 11,
+    "mulddae": 10,
     "events": [
      {
       "type": "low",
@@ -6932,14 +6900,46 @@
       "val": "164"
      }
     ]
+   },
+   {
+    "dateLabel": "12/27",
+    "dow": "일요일",
+    "isToday": false,
+    "mulddae": 12,
+    "events": [
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "04:31",
+      "val": "-10"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "11:13",
+      "val": "201"
+     },
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "17:08",
+      "val": "11"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "23:23",
+      "val": "158"
+     }
+    ]
    }
   ],
   "yrMax": "247.0",
   "yrMaxDt": "2026-08-12 21:00",
   "yrMin": "-12.0",
   "yrMinDt": "2026-02-04 03:58",
-  "waterTemp": "14.6",
-  "waterTempTime": "2026-12-19 06:14:00"
+  "waterTemp": "14.2",
+  "waterTempTime": "2026-12-20 05:34:00"
  },
  {
   "slug": "거문도",
@@ -6953,41 +6953,9 @@
   "lat": "34.02833",
   "tideDays": [
    {
-    "dateLabel": "12/19",
-    "dow": "토요일",
-    "isToday": true,
-    "mulddae": 2,
-    "events": [
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "05:12",
-      "val": "223"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "11:12",
-      "val": "136"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "17:08",
-      "val": "225"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "23:47",
-      "val": "89"
-     }
-    ]
-   },
-   {
     "dateLabel": "12/20",
     "dow": "일요일",
-    "isToday": false,
+    "isToday": true,
     "mulddae": 1,
     "events": [
      {
@@ -7201,14 +7169,40 @@
       "val": "276"
      }
     ]
+   },
+   {
+    "dateLabel": "12/27",
+    "dow": "일요일",
+    "isToday": false,
+    "mulddae": 13,
+    "events": [
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "05:40",
+      "val": "5"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "12:12",
+      "val": "344"
+     },
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "18:35",
+      "val": "77"
+     }
+    ]
    }
   ],
   "yrMax": "377.0",
   "yrMaxDt": "2006-09-07 21:46",
   "yrMin": "-30.0",
   "yrMinDt": "2006-03-01 04:24",
-  "waterTemp": "15.6",
-  "waterTempTime": "2026-12-19 06:14:00"
+  "waterTemp": "14.9",
+  "waterTempTime": "2026-12-20 05:34:00"
  },
  {
   "slug": "강화대교",
@@ -7222,42 +7216,10 @@
   "lat": "37.73194",
   "tideDays": [
    {
-    "dateLabel": "12/19",
-    "dow": "토요일",
-    "isToday": true,
-    "mulddae": 1,
-    "events": [
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "00:25",
-      "val": "483"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "07:21",
-      "val": "124"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "13:24",
-      "val": "482"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "19:45",
-      "val": "156"
-     }
-    ]
-   },
-   {
     "dateLabel": "12/20",
     "dow": "일요일",
-    "isToday": false,
-    "mulddae": 4,
+    "isToday": true,
+    "mulddae": 1,
     "events": [
      {
       "type": "high",
@@ -7289,7 +7251,7 @@
     "dateLabel": "12/21",
     "dow": "월요일",
     "isToday": false,
-    "mulddae": 7,
+    "mulddae": 5,
     "events": [
      {
       "type": "high",
@@ -7321,7 +7283,7 @@
     "dateLabel": "12/22",
     "dow": "화요일",
     "isToday": false,
-    "mulddae": 10,
+    "mulddae": 9,
     "events": [
      {
       "type": "high",
@@ -7379,7 +7341,7 @@
     "dateLabel": "12/24",
     "dow": "목요일",
     "isToday": false,
-    "mulddae": 14,
+    "mulddae": 13,
     "events": [
      {
       "type": "low",
@@ -7470,6 +7432,38 @@
       "val": "710"
      }
     ]
+   },
+   {
+    "dateLabel": "12/27",
+    "dow": "일요일",
+    "isToday": false,
+    "mulddae": 13,
+    "events": [
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "03:30",
+      "val": "112"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "08:10",
+      "val": "587"
+     },
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "15:29",
+      "val": "65"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "20:35",
+      "val": "696"
+     }
+    ]
    }
   ],
   "yrMax": "783.0",
@@ -7489,42 +7483,10 @@
   "lat": "34.68416",
   "tideDays": [
    {
-    "dateLabel": "12/19",
-    "dow": "토요일",
-    "isToday": true,
-    "mulddae": 1,
-    "events": [
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "02:32",
-      "val": "81"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "09:08",
-      "val": "256"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "15:07",
-      "val": "113"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "21:18",
-      "val": "248"
-     }
-    ]
-   },
-   {
     "dateLabel": "12/20",
     "dow": "일요일",
-    "isToday": false,
-    "mulddae": 3,
+    "isToday": true,
+    "mulddae": 1,
     "events": [
      {
       "type": "low",
@@ -7556,7 +7518,7 @@
     "dateLabel": "12/21",
     "dow": "월요일",
     "isToday": false,
-    "mulddae": 6,
+    "mulddae": 4,
     "events": [
      {
       "type": "low",
@@ -7588,7 +7550,7 @@
     "dateLabel": "12/22",
     "dow": "화요일",
     "isToday": false,
-    "mulddae": 9,
+    "mulddae": 8,
     "events": [
      {
       "type": "low",
@@ -7737,14 +7699,46 @@
       "val": "65"
      }
     ]
+   },
+   {
+    "dateLabel": "12/27",
+    "dow": "일요일",
+    "isToday": false,
+    "mulddae": 12,
+    "events": [
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "03:36",
+      "val": "290"
+     },
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "09:22",
+      "val": "-9"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "16:25",
+      "val": "360"
+     },
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "22:20",
+      "val": "63"
+     }
+    ]
    }
   ],
   "yrMax": "404.0",
   "yrMaxDt": "2015-09-30 15:23",
   "yrMin": "-40.0",
   "yrMinDt": "2015-03-22 21:00",
-  "waterTemp": "11.5",
-  "waterTempTime": "2026-12-19 06:14:00"
+  "waterTemp": "10.6",
+  "waterTempTime": "2026-12-20 05:33:00"
  },
  {
   "slug": "대청도",
@@ -7758,42 +7752,10 @@
   "lat": "37.82522",
   "tideDays": [
    {
-    "dateLabel": "12/19",
-    "dow": "토요일",
-    "isToday": true,
-    "mulddae": 1,
-    "events": [
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "00:29",
-      "val": "266"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "07:19",
-      "val": "94"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "13:41",
-      "val": "263"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "19:54",
-      "val": "141"
-     }
-    ]
-   },
-   {
     "dateLabel": "12/20",
     "dow": "일요일",
-    "isToday": false,
-    "mulddae": 3,
+    "isToday": true,
+    "mulddae": 1,
     "events": [
      {
       "type": "high",
@@ -7825,7 +7787,7 @@
     "dateLabel": "12/21",
     "dow": "월요일",
     "isToday": false,
-    "mulddae": 6,
+    "mulddae": 4,
     "events": [
      {
       "type": "high",
@@ -7857,7 +7819,7 @@
     "dateLabel": "12/22",
     "dow": "화요일",
     "isToday": false,
-    "mulddae": 9,
+    "mulddae": 8,
     "events": [
      {
       "type": "high",
@@ -8006,6 +7968,38 @@
       "val": "404"
      }
     ]
+   },
+   {
+    "dateLabel": "12/27",
+    "dow": "일요일",
+    "isToday": false,
+    "mulddae": 13,
+    "events": [
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "02:45",
+      "val": "67"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "07:56",
+      "val": "280"
+     },
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "14:16",
+      "val": "-8"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "20:49",
+      "val": "390"
+     }
+    ]
    }
   ],
   "yrMax": "456.0",
@@ -8025,42 +8019,10 @@
   "lat": "36.11722",
   "tideDays": [
    {
-    "dateLabel": "12/19",
-    "dow": "토요일",
-    "isToday": true,
-    "mulddae": 1,
-    "events": [
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "04:21",
-      "val": "144"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "10:33",
-      "val": "423"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "16:57",
-      "val": "188"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "22:44",
-      "val": "420"
-     }
-    ]
-   },
-   {
     "dateLabel": "12/20",
     "dow": "일요일",
-    "isToday": false,
-    "mulddae": 3,
+    "isToday": true,
+    "mulddae": 1,
     "events": [
      {
       "type": "low",
@@ -8092,7 +8054,7 @@
     "dateLabel": "12/21",
     "dow": "월요일",
     "isToday": false,
-    "mulddae": 6,
+    "mulddae": 4,
     "events": [
      {
       "type": "low",
@@ -8118,7 +8080,7 @@
     "dateLabel": "12/22",
     "dow": "화요일",
     "isToday": false,
-    "mulddae": 8,
+    "mulddae": 7,
     "events": [
      {
       "type": "high",
@@ -8150,7 +8112,7 @@
     "dateLabel": "12/23",
     "dow": "수요일",
     "isToday": false,
-    "mulddae": 11,
+    "mulddae": 10,
     "events": [
      {
       "type": "high",
@@ -8273,14 +8235,40 @@
       "val": "69"
      }
     ]
+   },
+   {
+    "dateLabel": "12/27",
+    "dow": "일요일",
+    "isToday": false,
+    "mulddae": 13,
+    "events": [
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "05:08",
+      "val": "497"
+     },
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "11:40",
+      "val": "-14"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "17:51",
+      "val": "595"
+     }
+    ]
    }
   ],
   "yrMax": "659.0",
   "yrMaxDt": "2026-07-17 05:21",
   "yrMin": "-16.0",
   "yrMinDt": "2026-01-05 10:45",
-  "waterTemp": "11.5",
-  "waterTempTime": "2026-12-19 06:14:00"
+  "waterTemp": "11.1",
+  "waterTempTime": "2026-12-20 05:34:00"
  },
  {
   "slug": "굴업도",
@@ -8294,36 +8282,10 @@
   "lat": "37.19444",
   "tideDays": [
    {
-    "dateLabel": "12/19",
-    "dow": "토요일",
-    "isToday": true,
-    "mulddae": 1,
-    "events": [
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "05:25",
-      "val": "191"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "11:52",
-      "val": "534"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "17:59",
-      "val": "236"
-     }
-    ]
-   },
-   {
     "dateLabel": "12/20",
     "dow": "일요일",
-    "isToday": false,
-    "mulddae": 3,
+    "isToday": true,
+    "mulddae": 1,
     "events": [
      {
       "type": "high",
@@ -8355,7 +8317,7 @@
     "dateLabel": "12/21",
     "dow": "월요일",
     "isToday": false,
-    "mulddae": 6,
+    "mulddae": 4,
     "events": [
      {
       "type": "high",
@@ -8387,7 +8349,7 @@
     "dateLabel": "12/22",
     "dow": "화요일",
     "isToday": false,
-    "mulddae": 9,
+    "mulddae": 8,
     "events": [
      {
       "type": "high",
@@ -8536,6 +8498,38 @@
       "val": "751"
      }
     ]
+   },
+   {
+    "dateLabel": "12/27",
+    "dow": "일요일",
+    "isToday": false,
+    "mulddae": 13,
+    "events": [
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "00:58",
+      "val": "98"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "06:42",
+      "val": "626"
+     },
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "12:50",
+      "val": "3"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "19:19",
+      "val": "737"
+     }
+    ]
    }
   ],
   "yrMax": "803.0",
@@ -8555,41 +8549,9 @@
   "lat": "37.24058",
   "tideDays": [
    {
-    "dateLabel": "12/19",
-    "dow": "토요일",
-    "isToday": true,
-    "mulddae": 5,
-    "events": [
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "04:26",
-      "val": "4"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "10:42",
-      "val": "10"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "15:28",
-      "val": "8"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "21:50",
-      "val": "17"
-     }
-    ]
-   },
-   {
     "dateLabel": "12/20",
     "dow": "일요일",
-    "isToday": false,
+    "isToday": true,
     "mulddae": 7,
     "events": [
      {
@@ -8731,6 +8693,26 @@
       "val": "-11"
      }
     ]
+   },
+   {
+    "dateLabel": "12/27",
+    "dow": "일요일",
+    "isToday": false,
+    "mulddae": 13,
+    "events": [
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "03:13",
+      "val": "24"
+     },
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "11:29",
+      "val": "-11"
+     }
+    ]
    }
   ],
   "yrMax": "",
@@ -8750,36 +8732,10 @@
   "lat": "37.23861",
   "tideDays": [
    {
-    "dateLabel": "12/19",
-    "dow": "토요일",
-    "isToday": true,
-    "mulddae": 1,
-    "events": [
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "05:28",
-      "val": "215"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "11:52",
-      "val": "612"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "18:01",
-      "val": "260"
-     }
-    ]
-   },
-   {
     "dateLabel": "12/20",
     "dow": "일요일",
-    "isToday": false,
-    "mulddae": 3,
+    "isToday": true,
+    "mulddae": 1,
     "events": [
      {
       "type": "high",
@@ -8811,7 +8767,7 @@
     "dateLabel": "12/21",
     "dow": "월요일",
     "isToday": false,
-    "mulddae": 6,
+    "mulddae": 4,
     "events": [
      {
       "type": "high",
@@ -8843,7 +8799,7 @@
     "dateLabel": "12/22",
     "dow": "화요일",
     "isToday": false,
-    "mulddae": 9,
+    "mulddae": 8,
     "events": [
      {
       "type": "high",
@@ -8992,6 +8948,38 @@
       "val": "843"
      }
     ]
+   },
+   {
+    "dateLabel": "12/27",
+    "dow": "일요일",
+    "isToday": false,
+    "mulddae": 13,
+    "events": [
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "01:00",
+      "val": "94"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "06:44",
+      "val": "725"
+     },
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "12:59",
+      "val": "-2"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "19:18",
+      "val": "829"
+     }
+    ]
    }
   ],
   "yrMax": "900.0",
@@ -9011,36 +8999,10 @@
   "lat": "37.54555",
   "tideDays": [
    {
-    "dateLabel": "12/19",
-    "dow": "토요일",
-    "isToday": true,
-    "mulddae": 1,
-    "events": [
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "05:41",
-      "val": "230"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "12:06",
-      "val": "667"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "18:16",
-      "val": "275"
-     }
-    ]
-   },
-   {
     "dateLabel": "12/20",
     "dow": "일요일",
-    "isToday": false,
-    "mulddae": 3,
+    "isToday": true,
+    "mulddae": 1,
     "events": [
      {
       "type": "high",
@@ -9072,7 +9034,7 @@
     "dateLabel": "12/21",
     "dow": "월요일",
     "isToday": false,
-    "mulddae": 6,
+    "mulddae": 4,
     "events": [
      {
       "type": "high",
@@ -9104,7 +9066,7 @@
     "dateLabel": "12/22",
     "dow": "화요일",
     "isToday": false,
-    "mulddae": 9,
+    "mulddae": 8,
     "events": [
      {
       "type": "high",
@@ -9253,6 +9215,38 @@
       "val": "923"
      }
     ]
+   },
+   {
+    "dateLabel": "12/27",
+    "dow": "일요일",
+    "isToday": false,
+    "mulddae": 13,
+    "events": [
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "01:19",
+      "val": "85"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "07:09",
+      "val": "798"
+     },
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "13:21",
+      "val": "-7"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "19:40",
+      "val": "905"
+     }
+    ]
    }
   ],
   "yrMax": "987.0",
@@ -9272,41 +9266,9 @@
   "lat": "34.90367",
   "tideDays": [
    {
-    "dateLabel": "12/19",
-    "dow": "토요일",
-    "isToday": true,
-    "mulddae": 1,
-    "events": [
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "04:38",
-      "val": "262"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "10:23",
-      "val": "142"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "16:45",
-      "val": "259"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "23:09",
-      "val": "102"
-     }
-    ]
-   },
-   {
     "dateLabel": "12/20",
     "dow": "일요일",
-    "isToday": false,
+    "isToday": true,
     "mulddae": 1,
     "events": [
      {
@@ -9520,6 +9482,38 @@
       "val": "318"
      }
     ]
+   },
+   {
+    "dateLabel": "12/27",
+    "dow": "일요일",
+    "isToday": false,
+    "mulddae": 13,
+    "events": [
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "05:03",
+      "val": "4"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "11:38",
+      "val": "386"
+     },
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "17:39",
+      "val": "55"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "23:51",
+      "val": "309"
+     }
+    ]
    }
   ],
   "yrMax": "425.0",
@@ -9539,42 +9533,10 @@
   "lat": "36.91305",
   "tideDays": [
    {
-    "dateLabel": "12/19",
-    "dow": "토요일",
-    "isToday": true,
-    "mulddae": 1,
-    "events": [
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "05:10",
-      "val": "189"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "11:35",
-      "val": "538"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "17:46",
-      "val": "239"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "23:45",
-      "val": "531"
-     }
-    ]
-   },
-   {
     "dateLabel": "12/20",
     "dow": "일요일",
-    "isToday": false,
-    "mulddae": 3,
+    "isToday": true,
+    "mulddae": 1,
     "events": [
      {
       "type": "low",
@@ -9600,7 +9562,7 @@
     "dateLabel": "12/21",
     "dow": "월요일",
     "isToday": false,
-    "mulddae": 6,
+    "mulddae": 4,
     "events": [
      {
       "type": "high",
@@ -9632,7 +9594,7 @@
     "dateLabel": "12/22",
     "dow": "화요일",
     "isToday": false,
-    "mulddae": 9,
+    "mulddae": 8,
     "events": [
      {
       "type": "high",
@@ -9664,7 +9626,7 @@
     "dateLabel": "12/23",
     "dow": "수요일",
     "isToday": false,
-    "mulddae": 11,
+    "mulddae": 10,
     "events": [
      {
       "type": "high",
@@ -9696,7 +9658,7 @@
     "dateLabel": "12/24",
     "dow": "목요일",
     "isToday": false,
-    "mulddae": 13,
+    "mulddae": 12,
     "events": [
      {
       "type": "high",
@@ -9781,6 +9743,38 @@
       "val": "755"
      }
     ]
+   },
+   {
+    "dateLabel": "12/27",
+    "dow": "일요일",
+    "isToday": false,
+    "mulddae": 13,
+    "events": [
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "00:40",
+      "val": "87"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "06:21",
+      "val": "630"
+     },
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "12:35",
+      "val": "-5"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "18:59",
+      "val": "743"
+     }
+    ]
    }
   ],
   "yrMax": "812.0",
@@ -9800,42 +9794,10 @@
   "lat": "36.12888",
   "tideDays": [
    {
-    "dateLabel": "12/19",
-    "dow": "토요일",
-    "isToday": true,
-    "mulddae": 1,
-    "events": [
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "04:20",
-      "val": "177"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "10:22",
-      "val": "498"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "16:56",
-      "val": "222"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "22:37",
-      "val": "497"
-     }
-    ]
-   },
-   {
     "dateLabel": "12/20",
     "dow": "일요일",
-    "isToday": false,
-    "mulddae": 3,
+    "isToday": true,
+    "mulddae": 1,
     "events": [
      {
       "type": "low",
@@ -9867,7 +9829,7 @@
     "dateLabel": "12/21",
     "dow": "월요일",
     "isToday": false,
-    "mulddae": 6,
+    "mulddae": 4,
     "events": [
      {
       "type": "low",
@@ -9893,7 +9855,7 @@
     "dateLabel": "12/22",
     "dow": "화요일",
     "isToday": false,
-    "mulddae": 9,
+    "mulddae": 8,
     "events": [
      {
       "type": "high",
@@ -10048,6 +10010,32 @@
       "val": "76"
      }
     ]
+   },
+   {
+    "dateLabel": "12/27",
+    "dow": "일요일",
+    "isToday": false,
+    "mulddae": 13,
+    "events": [
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "05:08",
+      "val": "585"
+     },
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "11:50",
+      "val": "-1"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "17:48",
+      "val": "683"
+     }
+    ]
    }
   ],
   "yrMax": "761.0",
@@ -10067,36 +10055,10 @@
   "lat": "37.33805",
   "tideDays": [
    {
-    "dateLabel": "12/19",
-    "dow": "토요일",
-    "isToday": true,
-    "mulddae": 1,
-    "events": [
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "05:30",
-      "val": "229"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "11:53",
-      "val": "640"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "18:05",
-      "val": "274"
-     }
-    ]
-   },
-   {
     "dateLabel": "12/20",
     "dow": "일요일",
-    "isToday": false,
-    "mulddae": 3,
+    "isToday": true,
+    "mulddae": 1,
     "events": [
      {
       "type": "high",
@@ -10128,7 +10090,7 @@
     "dateLabel": "12/21",
     "dow": "월요일",
     "isToday": false,
-    "mulddae": 6,
+    "mulddae": 4,
     "events": [
      {
       "type": "high",
@@ -10160,7 +10122,7 @@
     "dateLabel": "12/22",
     "dow": "화요일",
     "isToday": false,
-    "mulddae": 9,
+    "mulddae": 8,
     "events": [
      {
       "type": "high",
@@ -10309,6 +10271,38 @@
       "val": "885"
      }
     ]
+   },
+   {
+    "dateLabel": "12/27",
+    "dow": "일요일",
+    "isToday": false,
+    "mulddae": 13,
+    "events": [
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "01:07",
+      "val": "93"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "06:51",
+      "val": "763"
+     },
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "13:06",
+      "val": "-2"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "19:24",
+      "val": "870"
+     }
+    ]
    }
   ],
   "yrMax": "949.0",
@@ -10328,42 +10322,10 @@
   "lat": "35.14722",
   "tideDays": [
    {
-    "dateLabel": "12/19",
-    "dow": "토요일",
-    "isToday": true,
-    "mulddae": 1,
-    "events": [
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "04:07",
-      "val": "126"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "09:44",
-      "val": "51"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "16:16",
-      "val": "123"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "22:31",
-      "val": "36"
-     }
-    ]
-   },
-   {
     "dateLabel": "12/20",
     "dow": "일요일",
-    "isToday": false,
-    "mulddae": 3,
+    "isToday": true,
+    "mulddae": 1,
     "events": [
      {
       "type": "high",
@@ -10395,7 +10357,7 @@
     "dateLabel": "12/21",
     "dow": "월요일",
     "isToday": false,
-    "mulddae": 4,
+    "mulddae": 2,
     "events": [
      {
       "type": "high",
@@ -10421,7 +10383,7 @@
     "dateLabel": "12/22",
     "dow": "화요일",
     "isToday": false,
-    "mulddae": 8,
+    "mulddae": 6,
     "events": [
      {
       "type": "low",
@@ -10485,7 +10447,7 @@
     "dateLabel": "12/24",
     "dow": "목요일",
     "isToday": false,
-    "mulddae": 13,
+    "mulddae": 12,
     "events": [
      {
       "type": "low",
@@ -10576,6 +10538,38 @@
       "val": "161"
      }
     ]
+   },
+   {
+    "dateLabel": "12/27",
+    "dow": "일요일",
+    "isToday": false,
+    "mulddae": 12,
+    "events": [
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "04:32",
+      "val": "-13"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "11:19",
+      "val": "192"
+     },
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "17:04",
+      "val": "-1"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "23:36",
+      "val": "155"
+     }
+    ]
    }
   ],
   "yrMax": "220.0",
@@ -10595,42 +10589,10 @@
   "lat": "35.07750",
   "tideDays": [
    {
-    "dateLabel": "12/19",
-    "dow": "토요일",
-    "isToday": true,
-    "mulddae": 1,
-    "events": [
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "04:03",
-      "val": "117"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "09:43",
-      "val": "48"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "16:11",
-      "val": "115"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "22:29",
-      "val": "33"
-     }
-    ]
-   },
-   {
     "dateLabel": "12/20",
     "dow": "일요일",
-    "isToday": false,
-    "mulddae": 3,
+    "isToday": true,
+    "mulddae": 1,
     "events": [
      {
       "type": "high",
@@ -10662,7 +10624,7 @@
     "dateLabel": "12/21",
     "dow": "월요일",
     "isToday": false,
-    "mulddae": 4,
+    "mulddae": 2,
     "events": [
      {
       "type": "high",
@@ -10688,7 +10650,7 @@
     "dateLabel": "12/22",
     "dow": "화요일",
     "isToday": false,
-    "mulddae": 8,
+    "mulddae": 6,
     "events": [
      {
       "type": "low",
@@ -10720,7 +10682,7 @@
     "dateLabel": "12/23",
     "dow": "수요일",
     "isToday": false,
-    "mulddae": 11,
+    "mulddae": 10,
     "events": [
      {
       "type": "low",
@@ -10843,6 +10805,38 @@
       "val": "150"
      }
     ]
+   },
+   {
+    "dateLabel": "12/27",
+    "dow": "일요일",
+    "isToday": false,
+    "mulddae": 13,
+    "events": [
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "04:29",
+      "val": "-12"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "11:11",
+      "val": "180"
+     },
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "17:02",
+      "val": "0"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "23:29",
+      "val": "144"
+     }
+    ]
    }
   ],
   "yrMax": "204.0",
@@ -10862,42 +10856,10 @@
   "lat": "37.49472",
   "tideDays": [
    {
-    "dateLabel": "12/19",
-    "dow": "토요일",
-    "isToday": true,
-    "mulddae": 1,
-    "events": [
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "05:17",
-      "val": "5"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "11:10",
-      "val": "11"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "16:22",
-      "val": "7"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "22:37",
-      "val": "18"
-     }
-    ]
-   },
-   {
     "dateLabel": "12/20",
     "dow": "일요일",
-    "isToday": false,
-    "mulddae": 4,
+    "isToday": true,
+    "mulddae": 2,
     "events": [
      {
       "type": "low",
@@ -10929,7 +10891,7 @@
     "dateLabel": "12/21",
     "dow": "월요일",
     "isToday": false,
-    "mulddae": 3,
+    "mulddae": 1,
     "events": [
      {
       "type": "low",
@@ -10955,7 +10917,7 @@
     "dateLabel": "12/22",
     "dow": "화요일",
     "isToday": false,
-    "mulddae": 8,
+    "mulddae": 7,
     "events": [
      {
       "type": "high",
@@ -10987,7 +10949,7 @@
     "dateLabel": "12/23",
     "dow": "수요일",
     "isToday": false,
-    "mulddae": 10,
+    "mulddae": 9,
     "events": [
      {
       "type": "high",
@@ -11019,7 +10981,7 @@
     "dateLabel": "12/24",
     "dow": "목요일",
     "isToday": false,
-    "mulddae": 13,
+    "mulddae": 12,
     "events": [
      {
       "type": "high",
@@ -11051,7 +11013,7 @@
     "dateLabel": "12/25",
     "dow": "금요일",
     "isToday": false,
-    "mulddae": 14,
+    "mulddae": 13,
     "events": [
      {
       "type": "high",
@@ -11110,6 +11072,38 @@
       "val": "13"
      }
     ]
+   },
+   {
+    "dateLabel": "12/27",
+    "dow": "일요일",
+    "isToday": false,
+    "mulddae": 13,
+    "events": [
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "04:14",
+      "val": "29"
+     },
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "12:08",
+      "val": "-9"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "19:27",
+      "val": "14"
+     },
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "23:13",
+      "val": "11"
+     }
+    ]
    }
   ],
   "yrMax": "68.0",
@@ -11129,36 +11123,10 @@
   "lat": "37.56083",
   "tideDays": [
    {
-    "dateLabel": "12/19",
-    "dow": "토요일",
-    "isToday": true,
-    "mulddae": 1,
-    "events": [
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "05:49",
-      "val": "222"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "12:15",
-      "val": "659"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "18:25",
-      "val": "274"
-     }
-    ]
-   },
-   {
     "dateLabel": "12/20",
     "dow": "일요일",
-    "isToday": false,
-    "mulddae": 3,
+    "isToday": true,
+    "mulddae": 1,
     "events": [
      {
       "type": "high",
@@ -11190,7 +11158,7 @@
     "dateLabel": "12/21",
     "dow": "월요일",
     "isToday": false,
-    "mulddae": 5,
+    "mulddae": 4,
     "events": [
      {
       "type": "high",
@@ -11222,7 +11190,7 @@
     "dateLabel": "12/22",
     "dow": "화요일",
     "isToday": false,
-    "mulddae": 8,
+    "mulddae": 7,
     "events": [
      {
       "type": "high",
@@ -11371,6 +11339,38 @@
       "val": "927"
      }
     ]
+   },
+   {
+    "dateLabel": "12/27",
+    "dow": "일요일",
+    "isToday": false,
+    "mulddae": 13,
+    "events": [
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "01:20",
+      "val": "84"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "07:06",
+      "val": "801"
+     },
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "13:20",
+      "val": "-19"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "19:38",
+      "val": "910"
+     }
+    ]
    }
   ],
   "yrMax": "992.0",
@@ -11390,42 +11390,10 @@
   "lat": "37.95565",
   "tideDays": [
    {
-    "dateLabel": "12/19",
-    "dow": "토요일",
-    "isToday": true,
-    "mulddae": 1,
-    "events": [
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "00:45",
-      "val": "270"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "07:41",
-      "val": "89"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "13:51",
-      "val": "270"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "20:19",
-      "val": "135"
-     }
-    ]
-   },
-   {
     "dateLabel": "12/20",
     "dow": "일요일",
-    "isToday": false,
-    "mulddae": 3,
+    "isToday": true,
+    "mulddae": 1,
     "events": [
      {
       "type": "high",
@@ -11457,7 +11425,7 @@
     "dateLabel": "12/21",
     "dow": "월요일",
     "isToday": false,
-    "mulddae": 6,
+    "mulddae": 4,
     "events": [
      {
       "type": "high",
@@ -11489,7 +11457,7 @@
     "dateLabel": "12/22",
     "dow": "화요일",
     "isToday": false,
-    "mulddae": 9,
+    "mulddae": 8,
     "events": [
      {
       "type": "high",
@@ -11638,6 +11606,38 @@
       "val": "412"
      }
     ]
+   },
+   {
+    "dateLabel": "12/27",
+    "dow": "일요일",
+    "isToday": false,
+    "mulddae": 12,
+    "events": [
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "02:53",
+      "val": "55"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "08:07",
+      "val": "287"
+     },
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "14:30",
+      "val": "-7"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "20:59",
+      "val": "397"
+     }
+    ]
    }
   ],
   "yrMax": "436.0",
@@ -11657,36 +11657,10 @@
   "lat": "37.65766",
   "tideDays": [
    {
-    "dateLabel": "12/19",
-    "dow": "토요일",
-    "isToday": true,
-    "mulddae": 1,
-    "events": [
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "06:09",
-      "val": "179"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "12:38",
-      "val": "504"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "18:38",
-      "val": "221"
-     }
-    ]
-   },
-   {
     "dateLabel": "12/20",
     "dow": "일요일",
-    "isToday": false,
-    "mulddae": 3,
+    "isToday": true,
+    "mulddae": 1,
     "events": [
      {
       "type": "high",
@@ -11718,7 +11692,7 @@
     "dateLabel": "12/21",
     "dow": "월요일",
     "isToday": false,
-    "mulddae": 6,
+    "mulddae": 4,
     "events": [
      {
       "type": "high",
@@ -11750,7 +11724,7 @@
     "dateLabel": "12/22",
     "dow": "화요일",
     "isToday": false,
-    "mulddae": 9,
+    "mulddae": 8,
     "events": [
      {
       "type": "high",
@@ -11899,6 +11873,38 @@
       "val": "730"
      }
     ]
+   },
+   {
+    "dateLabel": "12/27",
+    "dow": "일요일",
+    "isToday": false,
+    "mulddae": 13,
+    "events": [
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "01:47",
+      "val": "113"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "07:20",
+      "val": "602"
+     },
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "13:26",
+      "val": "21"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "19:55",
+      "val": "712"
+     }
+    ]
    }
   ],
   "yrMax": "771.0",
@@ -11918,42 +11924,10 @@
   "lat": "34.92416",
   "tideDays": [
    {
-    "dateLabel": "12/19",
-    "dow": "토요일",
-    "isToday": true,
-    "mulddae": 1,
-    "events": [
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "04:30",
-      "val": "207"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "10:17",
-      "val": "100"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "16:41",
-      "val": "201"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "23:04",
-      "val": "67"
-     }
-    ]
-   },
-   {
     "dateLabel": "12/20",
     "dow": "일요일",
-    "isToday": false,
-    "mulddae": 3,
+    "isToday": true,
+    "mulddae": 1,
     "events": [
      {
       "type": "high",
@@ -11985,7 +11959,7 @@
     "dateLabel": "12/21",
     "dow": "월요일",
     "isToday": false,
-    "mulddae": 3,
+    "mulddae": 1,
     "events": [
      {
       "type": "high",
@@ -12011,7 +11985,7 @@
     "dateLabel": "12/22",
     "dow": "화요일",
     "isToday": false,
-    "mulddae": 8,
+    "mulddae": 7,
     "events": [
      {
       "type": "low",
@@ -12075,7 +12049,7 @@
     "dateLabel": "12/24",
     "dow": "목요일",
     "isToday": false,
-    "mulddae": 13,
+    "mulddae": 12,
     "events": [
      {
       "type": "low",
@@ -12166,14 +12140,46 @@
       "val": "260"
      }
     ]
+   },
+   {
+    "dateLabel": "12/27",
+    "dow": "일요일",
+    "isToday": false,
+    "mulddae": 13,
+    "events": [
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "04:54",
+      "val": "-12"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "11:32",
+      "val": "323"
+     },
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "17:33",
+      "val": "28"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "23:40",
+      "val": "251"
+     }
+    ]
    }
   ],
   "yrMax": "359.0",
   "yrMaxDt": "2026-08-12 21:13",
   "yrMin": "-25.0",
   "yrMinDt": "2026-02-04 04:22",
-  "waterTemp": "13.7",
-  "waterTempTime": "2026-12-19 06:16:00"
+  "waterTemp": "13.2",
+  "waterTempTime": "2026-12-20 05:36:00"
  },
  {
   "slug": "마산",
@@ -12187,42 +12193,10 @@
   "lat": "35.19750",
   "tideDays": [
    {
-    "dateLabel": "12/19",
-    "dow": "토요일",
-    "isToday": true,
-    "mulddae": 1,
-    "events": [
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "04:20",
-      "val": "124"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "09:51",
-      "val": "53"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "16:40",
-      "val": "123"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "22:38",
-      "val": "36"
-     }
-    ]
-   },
-   {
     "dateLabel": "12/20",
     "dow": "일요일",
-    "isToday": false,
-    "mulddae": 3,
+    "isToday": true,
+    "mulddae": 1,
     "events": [
      {
       "type": "high",
@@ -12254,7 +12228,7 @@
     "dateLabel": "12/21",
     "dow": "월요일",
     "isToday": false,
-    "mulddae": 4,
+    "mulddae": 1,
     "events": [
      {
       "type": "high",
@@ -12280,7 +12254,7 @@
     "dateLabel": "12/22",
     "dow": "화요일",
     "isToday": false,
-    "mulddae": 7,
+    "mulddae": 6,
     "events": [
      {
       "type": "low",
@@ -12312,7 +12286,7 @@
     "dateLabel": "12/23",
     "dow": "수요일",
     "isToday": false,
-    "mulddae": 10,
+    "mulddae": 9,
     "events": [
      {
       "type": "low",
@@ -12435,6 +12409,38 @@
       "val": "159"
      }
     ]
+   },
+   {
+    "dateLabel": "12/27",
+    "dow": "일요일",
+    "isToday": false,
+    "mulddae": 13,
+    "events": [
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "04:35",
+      "val": "-12"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "11:24",
+      "val": "194"
+     },
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "17:03",
+      "val": "-1"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "23:44",
+      "val": "152"
+     }
+    ]
    }
   ],
   "yrMax": "235.0",
@@ -12456,42 +12462,10 @@
   "lat": "35.02417",
   "tideDays": [
    {
-    "dateLabel": "12/19",
-    "dow": "토요일",
-    "isToday": true,
-    "mulddae": 1,
-    "events": [
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "04:08",
-      "val": "135"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "09:45",
-      "val": "70"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "16:10",
-      "val": "132"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "22:29",
-      "val": "53"
-     }
-    ]
-   },
-   {
     "dateLabel": "12/20",
     "dow": "일요일",
-    "isToday": false,
-    "mulddae": 3,
+    "isToday": true,
+    "mulddae": 1,
     "events": [
      {
       "type": "high",
@@ -12523,7 +12497,7 @@
     "dateLabel": "12/21",
     "dow": "월요일",
     "isToday": false,
-    "mulddae": 4,
+    "mulddae": 1,
     "events": [
      {
       "type": "high",
@@ -12549,7 +12523,7 @@
     "dateLabel": "12/22",
     "dow": "화요일",
     "isToday": false,
-    "mulddae": 8,
+    "mulddae": 6,
     "events": [
      {
       "type": "low",
@@ -12613,7 +12587,7 @@
     "dateLabel": "12/24",
     "dow": "목요일",
     "isToday": false,
-    "mulddae": 13,
+    "mulddae": 12,
     "events": [
      {
       "type": "low",
@@ -12704,14 +12678,46 @@
       "val": "162"
      }
     ]
+   },
+   {
+    "dateLabel": "12/27",
+    "dow": "일요일",
+    "isToday": false,
+    "mulddae": 13,
+    "events": [
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "04:31",
+      "val": "6"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "11:09",
+      "val": "193"
+     },
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "17:04",
+      "val": "19"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "23:26",
+      "val": "157"
+     }
+    ]
    }
   ],
   "yrMax": "228.0",
   "yrMaxDt": "2001-08-21 22:43",
   "yrMin": "-24.0",
   "yrMinDt": "2001-03-10 02:48",
-  "waterTemp": "13.3",
-  "waterTempTime": "2026-12-19 06:14:00"
+  "waterTemp": "14.1",
+  "waterTempTime": "2026-12-20 05:34:00"
  },
  {
   "slug": "교동대교",
@@ -12725,36 +12731,10 @@
   "lat": "37.78961",
   "tideDays": [
    {
-    "dateLabel": "12/19",
-    "dow": "토요일",
-    "isToday": true,
-    "mulddae": 1,
-    "events": [
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "06:37",
-      "val": "183"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "12:48",
-      "val": "610"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "19:12",
-      "val": "230"
-     }
-    ]
-   },
-   {
     "dateLabel": "12/20",
     "dow": "일요일",
-    "isToday": false,
-    "mulddae": 3,
+    "isToday": true,
+    "mulddae": 1,
     "events": [
      {
       "type": "high",
@@ -12786,7 +12766,7 @@
     "dateLabel": "12/21",
     "dow": "월요일",
     "isToday": false,
-    "mulddae": 6,
+    "mulddae": 5,
     "events": [
      {
       "type": "high",
@@ -12818,7 +12798,7 @@
     "dateLabel": "12/22",
     "dow": "화요일",
     "isToday": false,
-    "mulddae": 9,
+    "mulddae": 8,
     "events": [
      {
       "type": "high",
@@ -12967,6 +12947,38 @@
       "val": "847"
      }
     ]
+   },
+   {
+    "dateLabel": "12/27",
+    "dow": "일요일",
+    "isToday": false,
+    "mulddae": 14,
+    "events": [
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "02:34",
+      "val": "95"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "07:47",
+      "val": "729"
+     },
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "14:36",
+      "val": "10"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "20:12",
+      "val": "836"
+     }
+    ]
    }
   ],
   "yrMax": "",
@@ -12986,36 +12998,10 @@
   "lat": "37.22633",
   "tideDays": [
    {
-    "dateLabel": "12/19",
-    "dow": "토요일",
-    "isToday": true,
-    "mulddae": 1,
-    "events": [
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "05:39",
-      "val": "204"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "12:03",
-      "val": "562"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "18:11",
-      "val": "245"
-     }
-    ]
-   },
-   {
     "dateLabel": "12/20",
     "dow": "일요일",
-    "isToday": false,
-    "mulddae": 3,
+    "isToday": true,
+    "mulddae": 1,
     "events": [
      {
       "type": "high",
@@ -13047,7 +13033,7 @@
     "dateLabel": "12/21",
     "dow": "월요일",
     "isToday": false,
-    "mulddae": 6,
+    "mulddae": 4,
     "events": [
      {
       "type": "high",
@@ -13079,7 +13065,7 @@
     "dateLabel": "12/22",
     "dow": "화요일",
     "isToday": false,
-    "mulddae": 9,
+    "mulddae": 8,
     "events": [
      {
       "type": "high",
@@ -13111,7 +13097,7 @@
     "dateLabel": "12/23",
     "dow": "수요일",
     "isToday": false,
-    "mulddae": 11,
+    "mulddae": 10,
     "events": [
      {
       "type": "high",
@@ -13143,7 +13129,7 @@
     "dateLabel": "12/24",
     "dow": "목요일",
     "isToday": false,
-    "mulddae": 13,
+    "mulddae": 12,
     "events": [
      {
       "type": "high",
@@ -13228,6 +13214,38 @@
       "val": "793"
      }
     ]
+   },
+   {
+    "dateLabel": "12/27",
+    "dow": "일요일",
+    "isToday": false,
+    "mulddae": 13,
+    "events": [
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "01:03",
+      "val": "93"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "06:48",
+      "val": "668"
+     },
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "13:00",
+      "val": "-6"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "19:22",
+      "val": "779"
+     }
+    ]
    }
   ],
   "yrMax": "847.0",
@@ -13247,42 +13265,10 @@
   "lat": "36.67463",
   "tideDays": [
    {
-    "dateLabel": "12/19",
-    "dow": "토요일",
-    "isToday": true,
-    "mulddae": 1,
-    "events": [
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "04:49",
-      "val": "172"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "11:08",
-      "val": "488"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "17:24",
-      "val": "217"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "23:19",
-      "val": "486"
-     }
-    ]
-   },
-   {
     "dateLabel": "12/20",
     "dow": "일요일",
-    "isToday": false,
-    "mulddae": 3,
+    "isToday": true,
+    "mulddae": 1,
     "events": [
      {
       "type": "low",
@@ -13308,7 +13294,7 @@
     "dateLabel": "12/21",
     "dow": "월요일",
     "isToday": false,
-    "mulddae": 6,
+    "mulddae": 4,
     "events": [
      {
       "type": "high",
@@ -13340,7 +13326,7 @@
     "dateLabel": "12/22",
     "dow": "화요일",
     "isToday": false,
-    "mulddae": 9,
+    "mulddae": 8,
     "events": [
      {
       "type": "high",
@@ -13489,14 +13475,46 @@
       "val": "686"
      }
     ]
+   },
+   {
+    "dateLabel": "12/27",
+    "dow": "일요일",
+    "isToday": false,
+    "mulddae": 13,
+    "events": [
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "00:15",
+      "val": "90"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "05:47",
+      "val": "568"
+     },
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "12:09",
+      "val": "3"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "18:28",
+      "val": "671"
+     }
+    ]
    }
   ],
   "yrMax": "724.0",
   "yrMaxDt": "2011-05-19 05:00",
   "yrMin": "-27.0",
   "yrMinDt": "2011-03-23 00:18",
-  "waterTemp": "12.1",
-  "waterTempTime": "2026-12-19 06:15:00"
+  "waterTemp": "11.6",
+  "waterTempTime": "2026-12-20 05:39:00"
  },
  {
   "slug": "위도",
@@ -13510,42 +13528,10 @@
   "lat": "35.61808",
   "tideDays": [
    {
-    "dateLabel": "12/19",
-    "dow": "토요일",
-    "isToday": true,
-    "mulddae": 1,
-    "events": [
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "04:03",
-      "val": "156"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "10:09",
-      "val": "453"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "16:38",
-      "val": "208"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "22:21",
-      "val": "453"
-     }
-    ]
-   },
-   {
     "dateLabel": "12/20",
     "dow": "일요일",
-    "isToday": false,
-    "mulddae": 3,
+    "isToday": true,
+    "mulddae": 1,
     "events": [
      {
       "type": "low",
@@ -13577,7 +13563,7 @@
     "dateLabel": "12/21",
     "dow": "월요일",
     "isToday": false,
-    "mulddae": 6,
+    "mulddae": 4,
     "events": [
      {
       "type": "low",
@@ -13603,7 +13589,7 @@
     "dateLabel": "12/22",
     "dow": "화요일",
     "isToday": false,
-    "mulddae": 8,
+    "mulddae": 7,
     "events": [
      {
       "type": "high",
@@ -13635,7 +13621,7 @@
     "dateLabel": "12/23",
     "dow": "수요일",
     "isToday": false,
-    "mulddae": 11,
+    "mulddae": 10,
     "events": [
      {
       "type": "high",
@@ -13667,7 +13653,7 @@
     "dateLabel": "12/24",
     "dow": "목요일",
     "isToday": false,
-    "mulddae": 13,
+    "mulddae": 12,
     "events": [
      {
       "type": "high",
@@ -13758,6 +13744,32 @@
       "val": "75"
      }
     ]
+   },
+   {
+    "dateLabel": "12/27",
+    "dow": "일요일",
+    "isToday": false,
+    "mulddae": 13,
+    "events": [
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "04:48",
+      "val": "542"
+     },
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "11:20",
+      "val": "-4"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "17:28",
+      "val": "642"
+     }
+    ]
    }
   ],
   "yrMax": "701.0",
@@ -13777,42 +13789,10 @@
   "lat": "36.05177",
   "tideDays": [
    {
-    "dateLabel": "12/19",
-    "dow": "토요일",
-    "isToday": true,
-    "mulddae": 1,
-    "events": [
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "06:07",
-      "val": "15"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "12:53",
-      "val": "20"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "17:08",
-      "val": "18"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "22:44",
-      "val": "22"
-     }
-    ]
-   },
-   {
     "dateLabel": "12/20",
     "dow": "일요일",
-    "isToday": false,
-    "mulddae": 4,
+    "isToday": true,
+    "mulddae": 1,
     "events": [
      {
       "type": "low",
@@ -13844,7 +13824,7 @@
     "dateLabel": "12/21",
     "dow": "월요일",
     "isToday": false,
-    "mulddae": 7,
+    "mulddae": 5,
     "events": [
      {
       "type": "low",
@@ -13876,7 +13856,7 @@
     "dateLabel": "12/22",
     "dow": "화요일",
     "isToday": false,
-    "mulddae": 9,
+    "mulddae": 8,
     "events": [
      {
       "type": "low",
@@ -13902,7 +13882,7 @@
     "dateLabel": "12/23",
     "dow": "수요일",
     "isToday": false,
-    "mulddae": 10,
+    "mulddae": 9,
     "events": [
      {
       "type": "high",
@@ -13922,7 +13902,7 @@
     "dateLabel": "12/24",
     "dow": "목요일",
     "isToday": false,
-    "mulddae": 13,
+    "mulddae": 12,
     "events": [
      {
       "type": "high",
@@ -13977,14 +13957,46 @@
       "val": "6"
      }
     ]
+   },
+   {
+    "dateLabel": "12/27",
+    "dow": "일요일",
+    "isToday": false,
+    "mulddae": 12,
+    "events": [
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "04:24",
+      "val": "33"
+     },
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "13:22",
+      "val": "8"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "21:21",
+      "val": "24"
+     },
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "22:58",
+      "val": "23"
+     }
+    ]
    }
   ],
   "yrMax": "46.0",
   "yrMaxDt": "1996-06-18 15:30",
   "yrMin": "-20.0",
   "yrMinDt": "1996-02-19 10:30",
-  "waterTemp": "12.4",
-  "waterTempTime": "2026-12-16 17:46:00"
+  "waterTemp": "14.2",
+  "waterTempTime": "2026-12-20 05:39:00"
  },
  {
   "slug": "여호항",
@@ -13998,41 +14010,9 @@
   "lat": "34.66194",
   "tideDays": [
    {
-    "dateLabel": "12/19",
-    "dow": "토요일",
-    "isToday": true,
-    "mulddae": 1,
-    "events": [
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "05:01",
-      "val": "244"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "10:49",
-      "val": "121"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "17:07",
-      "val": "242"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "23:34",
-      "val": "77"
-     }
-    ]
-   },
-   {
     "dateLabel": "12/20",
     "dow": "일요일",
-    "isToday": false,
+    "isToday": true,
     "mulddae": 1,
     "events": [
      {
@@ -14246,6 +14226,32 @@
       "val": "303"
      }
     ]
+   },
+   {
+    "dateLabel": "12/27",
+    "dow": "일요일",
+    "isToday": false,
+    "mulddae": 13,
+    "events": [
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "05:30",
+      "val": "-16"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "12:06",
+      "val": "382"
+     },
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "18:12",
+      "val": "43"
+     }
+    ]
    }
   ],
   "yrMax": "425.0",
@@ -14265,36 +14271,10 @@
   "lat": "37.37306",
   "tideDays": [
    {
-    "dateLabel": "12/19",
-    "dow": "토요일",
-    "isToday": true,
-    "mulddae": 1,
-    "events": [
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "05:41",
-      "val": "223"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "12:04",
-      "val": "629"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "18:14",
-      "val": "266"
-     }
-    ]
-   },
-   {
     "dateLabel": "12/20",
     "dow": "일요일",
-    "isToday": false,
-    "mulddae": 3,
+    "isToday": true,
+    "mulddae": 1,
     "events": [
      {
       "type": "high",
@@ -14326,7 +14306,7 @@
     "dateLabel": "12/21",
     "dow": "월요일",
     "isToday": false,
-    "mulddae": 6,
+    "mulddae": 4,
     "events": [
      {
       "type": "high",
@@ -14358,7 +14338,7 @@
     "dateLabel": "12/22",
     "dow": "화요일",
     "isToday": false,
-    "mulddae": 9,
+    "mulddae": 8,
     "events": [
      {
       "type": "high",
@@ -14390,7 +14370,7 @@
     "dateLabel": "12/23",
     "dow": "수요일",
     "isToday": false,
-    "mulddae": 11,
+    "mulddae": 10,
     "events": [
      {
       "type": "high",
@@ -14422,7 +14402,7 @@
     "dateLabel": "12/24",
     "dow": "목요일",
     "isToday": false,
-    "mulddae": 13,
+    "mulddae": 12,
     "events": [
      {
       "type": "high",
@@ -14507,6 +14487,38 @@
       "val": "872"
      }
     ]
+   },
+   {
+    "dateLabel": "12/27",
+    "dow": "일요일",
+    "isToday": false,
+    "mulddae": 13,
+    "events": [
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "01:10",
+      "val": "85"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "06:54",
+      "val": "749"
+     },
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "13:10",
+      "val": "-9"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "19:25",
+      "val": "856"
+     }
+    ]
    }
   ],
   "yrMax": "927.0",
@@ -14526,42 +14538,10 @@
   "lat": "34.25142",
   "tideDays": [
    {
-    "dateLabel": "12/19",
-    "dow": "토요일",
-    "isToday": true,
-    "mulddae": 1,
-    "events": [
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "01:11",
-      "val": "87"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "07:59",
-      "val": "268"
-     },
-     {
-      "type": "low",
-      "typeLabel": "간조",
-      "time": "13:43",
-      "val": "129"
-     },
-     {
-      "type": "high",
-      "typeLabel": "만조",
-      "time": "19:57",
-      "val": "253"
-     }
-    ]
-   },
-   {
     "dateLabel": "12/20",
     "dow": "일요일",
-    "isToday": false,
-    "mulddae": 3,
+    "isToday": true,
+    "mulddae": 1,
     "events": [
      {
       "type": "low",
@@ -14593,7 +14573,7 @@
     "dateLabel": "12/21",
     "dow": "월요일",
     "isToday": false,
-    "mulddae": 6,
+    "mulddae": 4,
     "events": [
      {
       "type": "low",
@@ -14625,7 +14605,7 @@
     "dateLabel": "12/22",
     "dow": "화요일",
     "isToday": false,
-    "mulddae": 9,
+    "mulddae": 8,
     "events": [
      {
       "type": "low",
@@ -14774,13 +14754,45 @@
       "val": "51"
      }
     ]
+   },
+   {
+    "dateLabel": "12/27",
+    "dow": "일요일",
+    "isToday": false,
+    "mulddae": 12,
+    "events": [
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "01:56",
+      "val": "280"
+     },
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "07:48",
+      "val": "-35"
+     },
+     {
+      "type": "high",
+      "typeLabel": "만조",
+      "time": "15:03",
+      "val": "364"
+     },
+     {
+      "type": "low",
+      "typeLabel": "간조",
+      "time": "20:42",
+      "val": "54"
+     }
+    ]
    }
   ],
   "yrMax": "396.0",
   "yrMaxDt": "2026-08-13 00:50",
   "yrMin": "-41.0",
   "yrMinDt": "2026-01-05 06:46",
-  "waterTemp": "13.6",
-  "waterTempTime": "2026-12-19 06:19:00"
+  "waterTemp": "12.7",
+  "waterTempTime": "2026-12-20 05:39:00"
  }
 ]
